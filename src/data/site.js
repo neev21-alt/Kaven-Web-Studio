@@ -8,19 +8,19 @@ export const site = {
   name: "Kaven Web Studio",
   founder: "Neev",
   brandLine: "Kaven Web Studio · Websites for local businesses",
-  siteUrl: "https://kaven-web-studio.vercel.app",
+  siteUrl: "https://kavenwebstudio.cv",
   city: "Mumbai, India",
   meta: {
     title: "Kaven Web Studio – Websites for Cafés, Gyms & Startups",
     description: "Get a free homepage mockup in 48 hours. Fast, mobile-first websites for cafes, gyms and startups, with clear pricing and delivery timelines.",
-    url: "https://kaven-web-studio.vercel.app",
+    url: "https://kavenwebstudio.cv",
     ogImage: "/og-image.png",
     location: "Mumbai, India",
     phone: `+91 ${whatsappNumber.slice(2, 7)} ${whatsappNumber.slice(7)}`,
     whatsapp: whatsappNumber,
     email: "kaven5712@gmail.com",
     instagram: "@kaven.web.studio_",
-    plausibleDomain: "kaven-web-studio.vercel.app",
+    plausibleDomain: "kavenwebstudio.cv",
     clarityId: "YOUR_CLARITY_ID_HERE",
   },
   hero: {
@@ -134,7 +134,7 @@ export const site = {
   footer: {
     instagram: "@kaven.web.studio_",
     email: "kaven5712@gmail.com",
-    portfolio: "https://kaven-web-studio.vercel.app",
+    portfolio: "https://kavenwebstudio.cv",
     copyright: "© Kaven Web Studio · Made by Neev",
   },
 };
