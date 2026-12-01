@@ -1,10 +1,15 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
-import Index from "./pages/Index.jsx";
-import Pricing from "./pages/Pricing.jsx";
+import "@fontsource/inter/400.css";
+import "@fontsource/inter/500.css";
+import "@fontsource/inter/600.css";
+import "@fontsource/space-grotesk/600.css";
+import "@fontsource/space-grotesk/700.css";
+import App from "./App.jsx";
 import "./style.css";
 
-const path = window.location.pathname.replace(/\/+$/, "") || "/";
-const Page = path === "/pricing" ? Pricing : Index;
-
-createRoot(document.getElementById("root")).render(<Page />);
+createRoot(document.getElementById("root")).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+);

@@ -1,142 +1,241 @@
-// Single source of truth for public-facing portfolio content.
+// Single source of truth for Kaven Web Studio portfolio
 const whatsappNumber = "919011713499";
+
 export const generalMessage = "Hi Kaven Web Studio, I saw your portfolio and would like a free homepage mockup for my business.";
-export const whatsappUrl = (message = generalMessage) => `https://wa.me/${site.meta.whatsapp}?text=${encodeURIComponent(message)}`;
+
+export const whatsappUrl = (message = generalMessage) =>
+  `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
 export const instagramUrl = () => "https://instagram.com/kaven.web.studio_/";
 
 export const site = {
   name: "Kaven Web Studio",
-  founder: "Neev",
+  founder: "Neev Savla",
   brandLine: "Kaven Web Studio · Websites for local businesses",
-  siteUrl: "https://kavenwebstudio.cv",
   city: "Mumbai, India",
+  siteUrl: "https://kaven-web-studio.vercel.app",
+
   meta: {
-    title: "Kaven Web Studio – Websites for Cafés, Gyms & Startups",
-    description: "Get a free homepage mockup in 48 hours. Fast, mobile-first websites for cafes, gyms and startups, with clear pricing and delivery timelines.",
-    url: "https://kavenwebstudio.cv",
+    title: "Kaven Web Studio · Websites for Cafes, Gyms & Local Businesses",
+    description: "Get a free homepage mockup in 48 hours. Fast, mobile-first websites for cafes, gyms and local businesses with transparent pricing and delivery timelines.",
+    url: "https://kaven-web-studio.vercel.app",
     ogImage: "/og-image.png",
     location: "Mumbai, India",
-    phone: `+91 ${whatsappNumber.slice(2, 7)} ${whatsappNumber.slice(7)}`,
+    phone: "+91 90117 13499",
     whatsapp: whatsappNumber,
     email: "kaven5712@gmail.com",
     instagram: "@kaven.web.studio_",
-    plausibleDomain: "kavenwebstudio.cv",
-    clarityId: "YOUR_CLARITY_ID_HERE",
   },
+
   hero: {
-    headline: "Websites that bring local customers to your door.",
-    subhead: "I build clear, mobile-first websites for cafes, gyms and local businesses, so customers can see what you offer and get in touch.",
-    ctaPrimary: { label: "Get a Free Homepage Mockup", href: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(generalMessage)}` },
-    ctaSecondary: { label: "See Live Demos", href: "#demos" },
-    trustBadge: "Free homepage mockup in 48 hours · mobile-first · clear pricing",
+    headline: "Get a mobile-first website that turns Instagram visitors into WhatsApp orders — in 48 hours.",
+    subhead: "I build fast, clean, mobile-first websites for cafes, gyms, salons and coaching classes in Mumbai. Customers find your hours, menu, and location in seconds — then message you in one tap.",
+    ctaPrimary: {
+      label: "Get a Free Mockup on WhatsApp",
+      href: whatsappUrl(generalMessage),
+    },
+    ctaSecondary: {
+      label: "See Live Demos",
+      href: "#demos",
+    },
+    trustBadge: "Free homepage mockup in 48 hours · Mobile-first · Clear pricing",
   },
+
+  services: [
+    {
+      title: "Mobile-First Design",
+      desc: "Built for phones, where most visitors will open your link. Clear layouts, no pinching and no sideways scrolling.",
+      icon: "phone",
+    },
+    {
+      title: "WhatsApp & Call Buttons",
+      desc: "One-tap buttons so customers can place an order, book a trial, or message you without copying numbers.",
+      icon: "chat",
+    },
+    {
+      title: "Google Maps & Live Hours",
+      desc: "Clear opening times and an interactive map directions link so visitors never show up when you're closed.",
+      icon: "map",
+    },
+    {
+      title: "Basic Local SEO",
+      desc: "Page titles, meta descriptions, a sitemap and a Google Maps embed, so Google can understand your business.",
+      icon: "search",
+    },
+    {
+      title: "Menu & Service Highlights",
+      desc: "Clear menus, price tables, or class schedules designed so visitors can quickly browse what you offer.",
+      icon: "menu",
+    },
+    {
+      title: "Launch Help",
+      desc: "I help you set up hosting and your domain in your own name. Domain and hosting costs are paid by you.",
+      icon: "rocket",
+    },
+  ],
+
   demos: [
     {
       id: "cafe",
       kind: "cafe",
       label: "Brew & Bliss Cafe",
-    category: "Hospitality",
-    tagline: "Menu + Location + WhatsApp Contact",
-      screenshot: "/work/cafe-mobile.webp",
+      category: "Café & Restaurant Concept",
       desktop: "/work/cafe-desktop.webp",
       mobile: "/work/cafe-mobile.webp",
-      alt: "Brew & Bliss cafe concept website shown on a phone",
+      alt: "Brew & Bliss cafe concept website preview",
       link: "https://brew-and-bliss-cafe-tau.vercel.app/",
-      features: ["Menu", "Location and hours", "WhatsApp contact"],
-      description: "A warm, mobile-first cafe concept with a menu, location and clear ways to get in touch.",
+      whatThisShows: "Categorized menu with ₹ prices, Google Maps directions, and one-tap WhatsApp ordering.",
+      description: "A warm, mobile-first cafe concept with full menu, hours and direct contact paths.",
     },
     {
       id: "gym",
       kind: "gym",
       label: "IronPeak Gym",
-    category: "Fitness & Wellness",
-    tagline: "Plans + Classes + Enquiry Contact",
-      screenshot: "/work/gym-mobile.webp",
+      category: "Fitness & Wellness Concept",
       desktop: "/work/gym-desktop.webp",
       mobile: "/work/gym-mobile.webp",
-      alt: "IronPeak Gym concept website shown on a phone",
+      alt: "IronPeak Gym concept website preview",
       link: "https://ironpeak-gym-demo.vercel.app/",
-      features: ["Plans and classes", "Gym details", "Enquiry contact"],
-      description: "A focused gym concept to introduce the space, plans and next step for new members.",
+      whatThisShows: "Membership tiers, weekly timetable, facility tour, and WhatsApp trial booking.",
+      description: "A bold, high-contrast fitness club site built to turn visitors into trial gym members.",
     },
   ],
-  benefits: [
-    "Menu or plans page",
-    "Maps and opening hours",
-    "WhatsApp and Call buttons",
-    "Mobile-friendly design",
-    "Basic SEO setup",
-    "Fast hosting setup",
-  ],
-  proof: [
-    {
-      vertical: "CAFE",
-      name: "Brew & Bliss Cafe",
-      type: "Concept demo",
-      whatThisShows: "Menu with prices, location with Google Maps, and direct WhatsApp contact.",
-      link: "https://brew-and-bliss-cafe-tau.vercel.app/",
-    },
-    {
-      vertical: "GYM",
-      name: "IronPeak Gym",
-      type: "Concept demo",
-      whatThisShows: "Membership plans, weekly class schedule, and one-tap WhatsApp enquiry.",
-      link: "https://ironpeak-gym-demo.vercel.app/",
-    },
-  ],
-  process: [
-    { step: 1, title: "Free Mockup", desc: "Tell me about your business and I’ll share a homepage mockup within 48 hours." },
-    { step: 2, title: "Approve and Pay 50%", desc: "Once you approve the mockup and project details, you pay the first half and I get started." },
-    { step: 3, title: "Build and Preview", desc: "I build your site and share a preview so you can review the included edit rounds." },
-    { step: 4, title: "Final 50% and Launch", desc: "After the final payment, your website goes live on your domain." },
-  ],
-  pricing: {
-    note: "All prices in ₹. Domain and hosting are paid separately.",
-    launchOffer: {
-      label: "20% OFF FIRST 2 CLIENTS",
-      description: "20% off for the first 2 clients, in exchange for a short testimonial.",
-      prices: { starter: 6000, standard: 12000, premium: 20000 },
-    },
-    promo: { percent: 20, clients: 2, condition: "in exchange for a short testimonial" },
-    tiers: [
-      {
-        id: "starter", name: "Starter", price: 7500, launchPrice: 6000, period: "one-time", pages: "1 page", time: "3-5 days",
-        deliverables: ["Menu highlights, map and hours", "Call button", "Basic SEO", "2 revision rounds", "7 days support"],
-        cta: "Get a Free Mockup",
-      },
-      {
-        id: "standard", name: "Standard", price: 15000, launchPrice: 12000, period: "one-time", pages: "Up to 5 pages", time: "7-10 days", popular: true,
-        deliverables: ["Full menu by category", "Photo gallery", "Enquiry button and social links", "2 revision rounds", "15 days support"],
-        cta: "Get a Free Mockup",
-      },
-      {
-        id: "premium", name: "Premium", price: 25000, launchPrice: 20000, period: "one-time", pages: "Up to 7 pages", time: "10-14 days",
-        deliverables: ["Everything in Standard", "QR table menu and order buttons", "Google Business Profile help", "3 revision rounds", "1 month care"],
-        cta: "Get a Free Mockup",
-      },
+
+  process: {
+    prereq: "To start your free mockup I need your business name, 2-3 photos or your Instagram link, and your menu or plan list.",
+    steps: [
+      { step: 1, title: "Free Mockup", desc: "Share your business details and I'll design a custom homepage mockup within 48 hours." },
+      { step: 2, title: "Approve and Pay 50%", desc: "Once you approve the mockup and scope, you pay 50% advance to start the build." },
+      { step: 3, title: "Build in 3 to 5 Days", desc: "I build the full site with smooth animations, mobile optimization, and your revision rounds." },
+      { step: 4, title: "Final 50% and Launch", desc: "After your final review and remaining payment, your website goes live on your custom domain." },
     ],
-    addOns: [
-      { name: "Extra page", price: 800, period: "", desc: "Per page" },
-      { name: "Menu update", price: 300, period: "", desc: "Per change" },
-      { name: "Extra edit round", price: 300, period: "", desc: "Per round" },
-      { name: "Domain setup", price: 500, period: "", desc: "Domain fee paid separately" },
-      { name: "Social media pack", price: 800, period: "", desc: "5 posts" },
-      { name: "Monthly care plan", price: 800, period: "/month", desc: "Small updates and upkeep" },
+    goodToKnow: [
+      "Final files and domain setup are handed over upon full payment.",
+      "You provide your photos, menu/plan text, and logo.",
+      "Domain registration and hosting fees are paid directly in your name.",
     ],
   },
+
+  pricing: {
+    note: "All prices in ₹. Domain registration and hosting are paid separately.",
+    launchOffer: {
+      label: "LAUNCH OFFER · 20% OFF FIRST 2 CLIENTS",
+      description: "20% off for the first 2 clients in exchange for a short honest video or text testimonial.",
+      prices: { starter: 6000, standard: 12000, premium: 20000 },
+    },
+    tiers: [
+      {
+        id: "starter",
+        name: "Starter",
+        price: 7500,
+        launchPrice: 6000,
+        period: "one-time",
+        pages: "1 Single Page",
+        time: "3-5 days delivery",
+        popular: false,
+        deliverables: [
+          "Complete single-page website",
+          "Menu highlights, map and hours",
+          "One-tap WhatsApp & Call buttons",
+          "Mobile-first responsive design",
+          "Basic local SEO & metadata setup",
+          "2 rounds of revisions included",
+          "7 days post-launch support",
+        ],
+      },
+      {
+        id: "standard",
+        name: "Standard",
+        price: 15000,
+        launchPrice: 12000,
+        period: "one-time",
+        pages: "Up to 5 Pages",
+        time: "7-10 days delivery",
+        popular: true,
+        deliverables: [
+          "Full multi-page website (up to 5 pages)",
+          "Categorized menu or detailed service plans",
+          "Photo gallery & customer contact paths",
+          "Google Maps directions embed",
+          "Google Business Profile guidance",
+          "2 rounds of revisions included",
+          "15 days post-launch support",
+        ],
+      },
+      {
+        id: "premium",
+        name: "Premium",
+        price: 25000,
+        launchPrice: 20000,
+        period: "one-time",
+        pages: "Up to 7 Pages",
+        time: "10-14 days delivery",
+        popular: false,
+        deliverables: [
+          "Everything included in Standard",
+          "QR code table menu / quick digital link",
+          "Google Business Profile guidance",
+          "3 rounds of revisions included",
+          "1 full month of care and maintenance",
+        ],
+      },
+    ],
+    terms: [
+      { term: "Revision round", desc: "One batch of changes sent together. A new round starts when you send the next batch." },
+      { term: "Basic SEO", desc: "Page titles, meta descriptions, sitemap, Google Maps embed and mobile-friendly setup." },
+      { term: "Support", desc: "Fixing bugs and answering questions about the site delivered. It does not include new pages or features." },
+      { term: "Client delays", desc: "If materials are not received within 7 days of the advance, the delivery date moves accordingly." },
+      { term: "Cancellation", desc: "The 50% advance is not refundable once building has started." },
+      { term: "Hosting and domain", desc: "You own the domain and pay its renewal; I help you set it up." },
+    ],
+    addOns: [
+      { name: "Extra page", price: 800, period: "", desc: "A standard page such as gallery or offers. Custom features are quoted separately." },
+      { name: "Menu update", price: 300, period: "", desc: "One request, up to 10 item or price changes." },
+      { name: "Extra edit round", price: 300, period: "", desc: "One more batch of changes, beyond the rounds in your package." },
+      { name: "Domain setup", price: 500, period: "", desc: "DNS and SSL configuration (domain fee is extra)" },
+      { name: "Social media pack", price: 800, period: "", desc: "5 custom promo graphics" },
+      { name: "Monthly care plan", price: 800, period: "/mo", desc: "Up to 3 small edits a month (text, prices, photos), done within 2 working days." },
+    ],
+  },
+
+  about: {
+    heading: "About Kaven Web Studio",
+    bio: "I'm Neev Savla, a student and front-end developer based in Mumbai. I build fast, clean, and practical websites for local cafes, gyms, salons and coaching centers. No agency overhead, no complicated jargon, and no waiting weeks for a reply. You get a free mockup first, and you only pay after you approve the direction.",
+    city: "Mumbai, Maharashtra",
+  },
+
   faqs: [
-    ["How long does a website take?", "Starter takes 3-5 days, Standard takes 7-10 days, and Premium takes 10-14 days."],
-    ["How does payment work?", "You pay 50% after approving the mockup and project details, then the remaining 50% before launch."],
-    ["Who pays for the domain and hosting?", "They are separate costs unless a package explicitly includes hosting. I can help you set them up in your name."],
-    ["How many edits are included?", "Starter and Standard include 2 edit rounds. Premium includes 3. Additional rounds are ₹300 each."],
-    ["Can you update the site later?", "Yes. You can request individual updates or choose the monthly care plan."],
+    {
+      q: "How long does a website take to build?",
+      a: "A 1-page Starter website takes 3 to 5 days. A multi-page Standard site takes 7 to 10 days once I have your photos, menu, and content.",
+    },
+    {
+      q: "How does payment work?",
+      a: "You get a free homepage mockup first. If you love it, you pay a 50% advance to start the build, and the remaining 50% after you review the finished site and before it goes live on your domain.",
+    },
+    {
+      q: "Who pays for the domain and hosting?",
+      a: "You own your domain (e.g., yourcafe.in) and hosting account directly in your name so you retain 100% control forever. I guide you step-by-step through purchasing them (typically under ₹1,000/year for .in domains).",
+    },
+    {
+      q: "How many edits are included in the build?",
+      a: "Starter and Standard packages include 2 rounds of revisions. Premium includes 3 rounds. A round is a full batch of edits you send at one time.",
+    },
+    {
+      q: "Can you update the website later when our prices or menu change?",
+      a: "Yes! You can request individual one-off updates whenever you like (₹300 per menu change) or pick the monthly care plan (₹800/month) for regular ongoing edits.",
+    },
   ],
+
+  contact: {
+    eyebrow: "HAVE A BUSINESS IN MIND?",
+    heading: "Let's get your next customer closer.",
+    subtext: "Message me on WhatsApp with your business name and what you sell. I'll reply with next steps.",
+  },
+
   footer: {
-    instagram: "@kaven.web.studio_",
-    email: "kaven5712@gmail.com",
-    portfolio: "https://kavenwebstudio.cv",
-    copyright: "© Kaven Web Studio · Made by Neev",
+    copyright: "© 2026 Kaven Web Studio",
+    tagline: "Designed with care in Mumbai.",
   },
 };
 
-export const isPlaceholder = (value) => typeof value === "string" && /^\[[^\]]+\]$/.test(value.trim());

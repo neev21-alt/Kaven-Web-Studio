@@ -1,3 +1,9 @@
-export default function Reveal({ as: Element = "div", className = "", children, ...props }) {
-  return <Element className={`reveal ${className}`.trim()} {...props}>{children}</Element>;
+import React from "react";
+
+export default function Reveal({ as: Component = "div", children, className = "", ...props }) {
+  return (
+    <Component className={`reveal ${className}`.trim()} {...props}>
+      {children}
+    </Component>
+  );
 }

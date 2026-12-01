@@ -1,9 +1,0 @@
-.env*
-node_modules
-.vercel
-dist
-tmp
-instagram
-output
-.playwright-cli
-startup-demo
