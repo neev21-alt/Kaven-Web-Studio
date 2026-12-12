@@ -8,17 +8,82 @@ export const whatsappUrl = (message = generalMessage) =>
 
 export const instagramUrl = () => "https://instagram.com/kaven.web.studio_/";
 
+// edit prices here
+export const moreServices = [
+  {
+    id: "qr-menu",
+    name: "QR Menu",
+    price: "₹2,500",
+    desc: "A mobile-friendly digital menu page for your cafe or restaurant, plus a printable QR code for your tables and counter.",
+    inclusions: [
+      "One menu page (up to 30 items)",
+      "Printable QR code (PNG and PDF)",
+      "1 round of edits",
+      "7 days support"
+    ],
+    hasDemo: true,
+    demoLink: "/qr-menu-demo",
+    waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the QR Menu service."
+  },
+  {
+    id: "gbp-setup",
+    name: "Google Business Profile setup",
+    price: "₹1,500",
+    desc: "Complete and tidy your Google listing so customers see the right name, hours, photos and contact details.",
+    inclusions: [
+      "Profile cleanup & correct hours",
+      "Category & photos upload",
+      "WhatsApp & website links",
+      "1 round of edits"
+    ],
+    waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the Google Business Profile setup service."
+  },
+  {
+    id: "wa-setup",
+    name: "WhatsApp Business setup",
+    price: "₹1,200",
+    desc: "A simple WhatsApp Business setup so customers get a clear first reply.",
+    inclusions: [
+      "Business profile",
+      "Greeting & away messages",
+      "Quick replies",
+      "Product or service catalogue"
+    ],
+    waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the WhatsApp Business setup service."
+  },
+  {
+    id: "qr-games",
+    name: "QR Games for customers",
+    price: "Custom quote",
+    desc: "A simple mini-game or quiz opened from a QR code, such as spin-to-win offers for repeat visits.",
+    inclusions: [
+      "Scoped & quoted for your business"
+    ],
+    waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the QR Games for customers service."
+  },
+  {
+    id: "automations",
+    name: "Simple automations",
+    price: "Custom quote",
+    desc: "Small automations such as sending enquiry forms to a Google Sheet or WhatsApp.",
+    inclusions: [
+      "Scoped & quoted for your business"
+    ],
+    waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the Simple automations service."
+  }
+];
+
 export const site = {
   name: "Kaven Web Studio",
   founder: "Neev Savla",
   brandLine: "Kaven Web Studio · Websites for local businesses",
   city: "Mumbai, India",
-  siteUrl: "https://kaven-web-studio.vercel.app",
+  siteUrl: "https://www.kavenwebstudio.cv",
 
   meta: {
     title: "Kaven Web Studio · Websites for Cafes, Gyms & Local Businesses",
-    description: "Get a free homepage mockup in 48 hours. Fast, mobile-first websites for cafes, gyms and local businesses with transparent pricing and delivery timelines.",
-    url: "https://kaven-web-studio.vercel.app",
+    description: "Get a free homepage mockup in 48 hours. Fast, mobile-first websites and QR menus for cafes, gyms and local businesses with transparent pricing and delivery timelines.",
+    url: "https://www.kavenwebstudio.cv",
     ogImage: "/og-image.png",
     location: "Mumbai, India",
     phone: "+91 90117 13499",
@@ -224,6 +289,14 @@ export const site = {
     {
       q: "Can you update the website later when our prices or menu change?",
       a: "Yes! You can request individual one-off updates whenever you like (₹300 per menu change) or pick the monthly care plan (₹800/month) for regular ongoing edits.",
+    },
+    {
+      q: "Can I just get a QR menu without a full website?",
+      a: "Yes. The QR Menu service is a single mobile-friendly page with a printable QR code. You can add a full website later.",
+    },
+    {
+      q: "Do QR games and automations have fixed prices?",
+      a: "No. They depend on what you need, so I give you a clear quote after a short chat.",
     },
   ],
 

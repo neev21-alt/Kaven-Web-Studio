@@ -1827,6 +1827,118 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
   transition-delay: 400ms;
 }
 
+/* More Services */
+.more-services-section {
+  background: var(--tint);
+}
+
+.more-services-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.more-service-card {
+  padding: 32px 28px;
+  background: var(--cream);
+  display: flex;
+  flex-direction: column;
+}
+
+.more-service-price {
+  font-family: var(--display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--teal);
+  font-variant-numeric: tabular-nums;
+}
+
+.more-service-desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.more-service-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: grid;
+  gap: 10px;
+}
+
+.more-service-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #374151;
+}
+
+.more-service-list svg {
+  width: 17px;
+  height: 17px;
+  color: var(--teal);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.more-service-footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.demo-sample-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--teal);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  min-height: 32px;
+  transition: color 0.2s ease;
+}
+
+.demo-sample-link:hover {
+  color: var(--teal-hover);
+}
+
+.more-wa-btn {
+  width: 100%;
+  background: var(--ink);
+  color: #FFFFFF;
+  border-radius: 999px;
+  font-size: 15px;
+}
+
+.more-wa-btn:hover {
+  background: #0F172A;
+  color: #FFFFFF;
+}
+
+.pricing__more-note {
+  font-size: 14.5px;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 18px;
+}
+
+.pricing__more-note a {
+  color: var(--teal);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pricing__more-note a:hover {
+  color: var(--teal-hover);
+}
+
 /* ==========================================================================
    RESPONSIVE DESIGN (360px, 390px, 768px, 900px, 1280px)
    ========================================================================== */

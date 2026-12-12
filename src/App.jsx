@@ -5,6 +5,7 @@ import Services from "./components/Services.jsx";
 import Demos from "./components/Demos.jsx";
 import Process from "./components/Process.jsx";
 import Pricing from "./components/Pricing.jsx";
+import MoreServices from "./components/MoreServices.jsx";
 import About from "./components/About.jsx";
 import FAQ from "./components/FAQ.jsx";
 import Contact from "./components/Contact.jsx";
@@ -45,6 +46,7 @@ export default function App() {
         <Services />
         <Process />
         <Pricing />
+        <MoreServices />
         <About />
         <FAQ />
         <Contact />
