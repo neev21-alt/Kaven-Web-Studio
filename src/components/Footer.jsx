@@ -3,11 +3,13 @@ import { site, instagramUrl } from "../data/site.js";
 const footerNav = [
   ["Work", "#demos"],
   ["Services", "#services"],
+  ["More", "#services-more"],
   ["Pricing", "#pricing"],
   ["Process", "#process"],
   ["About", "#about"],
   ["FAQ", "#faq"],
   ["Contact", "#contact"],
+  ["Privacy Policy", "/privacy"],
 ];
 
 export default function Footer() {

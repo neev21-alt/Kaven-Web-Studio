@@ -9,7 +9,7 @@ export default function Hero() {
           <p className="eyebrow">
             <span className="eyebrow-dot" /> {hero.trustBadge}
           </p>
-          <h1>{hero.headline}</h1>
+          <h1>Free homepage mockup in 48 hours. Full website in 3 to 14 days.</h1>
           <p className="hero-sub">{hero.subhead}</p>
 
           <div className="button-row">

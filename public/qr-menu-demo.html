@@ -3,10 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>QR Menu Demo - Kaven Web Studio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Sample QR menu demo for cafes and restaurants - concept preview" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaven Web Studio · Websites for Cafes, Gyms & Local Businesses</title>
+  <meta name="description" content="Concept demo: QR menu for a sample cafe. Sample content for demonstration only." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kaven Web Studio · Websites for Cafes, Gyms & Local Businesses" />
+  <meta property="og:description" content="Concept demo: QR menu for a sample cafe. Sample content for demonstration only." />
+  <meta property="og:image" content="/og-image.png" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="https://www.kavenwebstudio.cv/qr-menu-demo" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kaven Web Studio · Websites for Cafes, Gyms & Local Businesses" />
+  <meta name="twitter:description" content="Concept demo: QR menu for a sample cafe. Sample content for demonstration only." />
+  <meta name="twitter:image" content="/og-image.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://www.kavenwebstudio.cv/qr-menu-demo" />
+
   <link rel="stylesheet" href="/style.css" />
   <style>
     .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
@@ -43,11 +59,64 @@
       font-size: 12px;
       color: #17212b;
     }
+    .demo-footer-note {
+      text-align: center;
+      margin-top: 32px;
+      padding: 16px;
+      background: var(--tint, #EEEAE0);
+      border-radius: 12px;
+      font-size: 14px;
+      color: var(--muted, #4A5562);
+    }
+    .cafe-header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .cafe-header h1 {
+      font-family: 'Plus Jakarta Sans', system-ui;
+      font-size: clamp(28px, 4vw, 36px);
+      margin-bottom: 8px;
+    }
+    .cafe-header .location {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 16px;
+    }
+    .cafe-header .sample-tag {
+      display: inline-block;
+      background: var(--teal, #1F7A70);
+      color: #FFFFFF;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .made-by {
+      text-align: center;
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <div class="demo-label">Concept demo</div>
+
+    <header class="cafe-header">
+      <h1>Brew &amp; Bliss Cafe</h1>
+      <div class="location">
+        <span>📍</span>
+        <span>Sample address: Andheri, Mumbai</span>
+      </div>
+      <span class="sample-tag">Concept demo</span>
+    </header>
+
     <div class="category-tabs">
       <span class="category-tab active" data-category="beverages">Beverages</span>
       <span class="category-tab" data-category="appetizers">Appetizers</span>
@@ -117,7 +186,22 @@
       </div>
     </div>
 
-    <a href="whatsapp://click?text=Hi%20Kaven%20Web%20Studio%2C%20I%27m%20interested%20in%20the%20QR%20Menu%20service." class="whatsapp-btn" target="_blank">Ask about this ↗</a>
+    <a href="https://wa.me/919011713499?text=Hi%20Kaven%20Web%20Studio%2C%20I%27m%20interested%20in%20the%20QR%20Menu%20service." class="whatsapp-btn" target="_blank" rel="noopener noreferrer">Ask about this ↗</a>
+
+    <p class="made-by">Made by Kaven Web Studio</p>
+
+    <div class="demo-footer-note">Sample content for demonstration</div>
   </div>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Kaven Web Studio · Websites for Cafes, Gyms & Local Businesses",
+    "description": "Concept demo: QR menu for a sample cafe. Sample content for demonstration only.",
+    "url": "https://www.kavenwebstudio.cv/qr-menu-demo"
+  }
+  </script>
 </body>
 </html>

@@ -9,6 +9,35 @@ export const whatsappUrl = (message = generalMessage) =>
 export const instagramUrl = () => "https://instagram.com/kaven.web.studio_/";
 
 // edit prices here
+export const LAUNCH_SPOTS_LEFT = 2;
+
+export const bundles = [
+  {
+    name: "Digital Menu",
+    desc: "QR menu + Google Business Profile + WhatsApp setup",
+    items: ["QR menu", "Google Business Profile setup", "WhatsApp Business setup"],
+    separateTotal: 5200,
+    bundlePrice: 4500,
+    waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the Digital Menu bundle."
+  },
+  {
+    name: "Cafe Starter",
+    desc: "Starter website + QR menu + Google Business Profile",
+    items: ["Starter website", "QR menu", "Google Business Profile setup"],
+    separateTotal: 11500,
+    bundlePrice: 9900,
+    waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the Cafe Starter bundle."
+  },
+  {
+    name: "Local Launch",
+    desc: "Standard website + QR menu + Google Business Profile + WhatsApp setup + social media pack",
+    items: ["Standard website", "QR menu", "Google Business Profile setup", "WhatsApp Business setup", "Social media pack"],
+    separateTotal: 21000,
+    bundlePrice: 18000,
+    waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the Local Launch bundle."
+  }
+];
+
 export const moreServices = [
   {
     id: "qr-menu",

@@ -485,7 +485,7 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 
 .wa-header-info small {
   font-size: 11px;
-  color: #667781;
+  color: #556670;
 }
 
 .wa-status-dot {
@@ -537,7 +537,7 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 .wa-time {
   display: block;
   font-size: 10px;
-  color: #667781;
+  color: #556670;
   text-align: right;
   margin-top: 4px;
 }
@@ -551,7 +551,7 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 
 .wa-action-bar span {
   font-size: 12px;
-  color: #667781;
+  color: #556670;
   font-weight: 500;
 }
 
@@ -1593,15 +1593,14 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 .faq-answer-inner {
   min-height: 0;
   overflow: hidden;
-  padding: 4px 24px 22px; /* Added 4px top padding */
+  padding: 0 24px 24px;
 }
 
 .faq-answer-inner p {
-  font-size: 15.5px; /* Slightly smaller for better fit */
+  font-size: 15.5px;
   line-height: 1.6;
   color: #374151;
-  margin-bottom: 0;
-  margin-top: -8px; /* Pulled up to reduce vertical gap from question */
+  margin: 0;
 }
 
 /* ==========================================================================

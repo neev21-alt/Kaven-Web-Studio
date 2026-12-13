@@ -22,20 +22,14 @@ const extraIcons = {
       <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
     </svg>
   ),
-  "qr-games": (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <circle cx="12" cy="12" r="10" />
-      <polygon points="10 8 16 12 10 16 10 8" />
-    </svg>
-  ),
-  "automations": (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-    </svg>
-  ),
 };
 
 export default function MoreServices() {
+  // Filter out QR Games and Automations
+  const displayedServices = moreServices.filter(
+    s => s.id !== "qr-games" && s.id !== "automations"
+  );
+
   return (
     <section className="services-section section more-services-section" id="services-more" aria-label="More services and extras">
       <div className="container">
@@ -53,7 +47,7 @@ export default function MoreServices() {
         </div>
 
         <div className="services-grid more-services-grid">
-          {moreServices.map((service, index) => (
+          {displayedServices.map((service, index) => (
             <Reveal as="article" className="service-card more-service-card" key={service.id} style={{ animationDelay: `${index * 80}ms` }}>
               <div className="service-card-top">
                 <span className="service-icon">{extraIcons[service.id] || extraIcons["qr-menu"]}</span>
@@ -89,6 +83,10 @@ export default function MoreServices() {
             </Reveal>
           ))}
         </div>
+
+        <p className="more-services-note reveal">
+          Also on request: QR customer games and simple automations. Message me for a quote.
+        </p>
       </div>
     </section>
   );

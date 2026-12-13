@@ -4,6 +4,7 @@ import { site, whatsappUrl, generalMessage } from "../data/site.js";
 const navLinks = [
   ["Work", "#demos"],
   ["Services", "#services"],
+  ["More", "#services-more"],
   ["Pricing", "#pricing"],
   ["Process", "#process"],
   ["About", "#about"],
