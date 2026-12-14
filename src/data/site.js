@@ -132,7 +132,7 @@ export const site = {
       label: "See Live Demos",
       href: "#demos",
     },
-    trustBadge: "Free homepage mockup in 48 hours · Mobile-first · Clear pricing",
+    trustBadge: "Free mockup in 48 hours · Mumbai",
   },
 
   services: [

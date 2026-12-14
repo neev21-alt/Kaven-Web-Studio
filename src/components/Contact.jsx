@@ -79,121 +79,103 @@ export default function Contact() {
             Instagram {meta.instagram}
           </a>
         </div>
-        <Reveal as="article" className="contact-form-card reveal">
-          {formState.success && (
-            <p className="form-success">Thank you! Your message has been sent.</p>
-          )}
-          {formState.error && (
-            <p className="form-error">{formState.error}</p>
-          )}
-          {!formState.success && !formState.error && (
-            <form onSubmit={handleSubmit} className="enquiry-form" aria-label="Enquiry form">
-              <div className="form-row">
+        {formConnected && (
+          <Reveal as="article" className="contact-form-card reveal">
+            {formState.success && (
+              <p className="form-success">Thank you! Your message has been sent.</p>
+            )}
+            {formState.error && (
+              <p className="form-error">{formState.error}</p>
+            )}
+            {!formState.success && !formState.error && (
+              <form onSubmit={handleSubmit} className="enquiry-form" aria-label="Enquiry form">
+                <div className="form-row">
+                  <div className="form-group">
+                    <label htmlFor="name" className="form-label">
+                      Name <span className="form-required">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      name="name"
+                      id="name"
+                      value={formState.name}
+                      onChange={handleChange}
+                      required
+                    />
+                  </div>
+                  <div className="form-group">
+                    <label htmlFor="business-name" className="form-label">
+                      Business name <span className="form-required">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      name="businessName"
+                      id="business-name"
+                      value={formState.businessName}
+                      onChange={handleChange}
+                      required
+                    />
+                  </div>
+                </div>
+                <div className="form-row">
+                  <div className="form-group">
+                    <label htmlFor="phone" className="form-label">
+                      Phone <span className="form-required">*</span>
+                    </label>
+                    <input
+                      type="tel"
+                      name="phone"
+                      id="phone"
+                      value={formState.phone}
+                      onChange={handleChange}
+                      required
+                    />
+                  </div>
+                  <div className="form-group">
+                    <label htmlFor="business-type" className="form-label">
+                      Business type <span className="form-required">*</span>
+                    </label>
+                    <select
+                      name="businessType"
+                      id="business-type"
+                      value={formState.businessType}
+                      onChange={handleChange}
+                      required
+                    >
+                      <option value="">Select business type</option>
+                      <option value="cafe">Cafe / Restaurant</option>
+                      <option value="gym">Gym / Fitness</option>
+                      <option value="salon">Salon / Spa</option>
+                      <option value="coaching">Coaching / Classes</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                </div>
                 <div className="form-group">
-                  <label htmlFor="name" className="form-label">
-                    Name <span className="form-required">*</span>
+                  <label htmlFor="message" className="form-label">
+                    Message <span className="form-required">*</span>
                   </label>
-                  <input
-                    type="text"
-                    name="name"
-                    id="name"
-                    value={formState.name}
+                  <textarea
+                    name="message"
+                    id="message"
+                    rows={4}
+                    value={formState.message}
                     onChange={handleChange}
-                    required={formConnected}
-                    disabled={!formConnected}
+                    required
                   />
-                  {!formConnected && (
-                    <p className="form-field-note">Form not connected yet</p>
-                  )}
                 </div>
-                <div className="form-group">
-                  <label htmlFor="business-name" className="form-label">
-                    Business name <span className="form-required">*</span>
-                  </label>
-                  <input
-                    type="text"
-                    name="businessName"
-                    id="business-name"
-                    value={formState.businessName}
-                    onChange={handleChange}
-                    required={formConnected}
-                    disabled={!formConnected}
-                  />
-                  {!formConnected && (
-                    <p className="form-field-note">Form not connected yet</p>
-                  )}
-                </div>
-              </div>
-              <div className="form-row">
-                <div className="form-group">
-                  <label htmlFor="phone" className="form-label">
-                    Phone <span className="form-required">*</span>
-                  </label>
-                  <input
-                    type="tel"
-                    name="phone"
-                    id="phone"
-                    value={formState.phone}
-                    onChange={handleChange}
-                    required={formConnected}
-                    disabled={!formConnected}
-                  />
-                  {!formConnected && (
-                    <p className="form-field-note">Form not connected yet</p>
-                  )}
-                </div>
-                <div className="form-group">
-                  <label htmlFor="business-type" className="form-label">
-                    Business type <span className="form-required">*</span>
-                  </label>
-                  <select
-                    name="businessType"
-                    id="business-type"
-                    value={formState.businessType}
-                    onChange={handleChange}
-                    required={formConnected}
-                    disabled={!formConnected}
-                  >
-                    <option value="">Select business type</option>
-                    <option value="cafe">Cafe / Restaurant</option>
-                    <option value="gym">Gym / Fitness</option>
-                    <option value="salon">Salon / Spa</option>
-                    <option value="coaching">Coaching / Classes</option>
-                    <option value="other">Other</option>
-                  </select>
-                  {!formConnected && (
-                    <p className="form-field-note">Form not connected yet</p>
-                  )}
-                </div>
-              </div>
-              <div className="form-group">
-                <label htmlFor="message" className="form-label">
-                  Message <span className="form-required">*</span>
-                </label>
-                <textarea
-                  name="message"
-                  id="message"
-                  rows={4}
-                  value={formState.message}
-                  onChange={handleChange}
-                  required={formConnected}
-                  disabled={!formConnected}
-                />
-                {!formConnected && (
-                  <p className="form-field-note">Form not connected yet</p>
-                )}
-              </div>
-              <button
-                type="submit"
-                className="button button-primary"
-                disabled={!canSubmit}
-                aria-disabled={!canSubmit}
-              >
-                {canSubmit ? "Send Message" : "Form not connected yet"}
-              </button>
-            </form>
-          )}
-        </Reveal>
+                <button
+                  type="submit"
+                  className="button button-primary"
+                  disabled={!canSubmit}
+                  aria-disabled={!canSubmit}
+                >
+                  Send Message
+                </button>
+              </form>
+            )}
+          </Reveal>
+        )}
         <span className="contact-decoration" aria-hidden="true">✳</span>
       </div>
     </section>

@@ -24,12 +24,12 @@
 
 .price-row {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: flex-end;
   gap: 8px;
 }
 
-.price-label { font-size: 12px; color: var(--on-dark-soft); }
+.price-label { font-size: 12px; color: var(--on-dark-soft); white-space: nowrap; }
 
 .launch-price { color: var(--amber); }
 
@@ -39,9 +39,10 @@
   font-size: 14px;
   color: var(--muted);
   text-align: center;
-  margin-top: 16px;
+  max-width: 600px;
+  margin: 16px auto 0;
   background: rgba(31, 122, 112, 0.05);
-  padding: 10px;
+  padding: 16px;
   border-radius: 10px;
 }
 

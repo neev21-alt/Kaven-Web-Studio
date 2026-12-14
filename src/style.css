@@ -484,7 +484,7 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 }
 
 .wa-header-info small {
-  font-size: 11px;
+  font-size: 13px;
   color: #556670;
 }
 
@@ -536,7 +536,7 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 
 .wa-time {
   display: block;
-  font-size: 10px;
+  font-size: 13px;
   color: #556670;
   text-align: right;
   margin-top: 4px;
@@ -550,7 +550,7 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 }
 
 .wa-action-bar span {
-  font-size: 12px;
+  font-size: 13px;
   color: #556670;
   font-weight: 500;
 }
@@ -590,7 +590,7 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 }
 
 .hero-floating-badge small {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--muted);
 }
 
@@ -1135,6 +1135,9 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
   flex-direction: column;
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease;
   position: relative;
+  min-height: 420px;
+  max-height: 460px;
+  overflow: hidden;
 }
 
 .package-card:hover {
@@ -1144,9 +1147,10 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 }
 
 .package-popular {
-  border: 2px solid var(--teal) !important;
+  border: 2px solid var(--teal);
   transform: translateY(0);
   animation: popular-glow 3s ease-in-out infinite;
+  min-height: 420px;
 }
 
 .package-popular:hover {
@@ -1237,6 +1241,7 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
   margin: 0;
   display: grid;
   gap: 12px;
+  flex: 1;
 }
 
 .pricing__features li {
@@ -1260,7 +1265,8 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
   font-size: 14px;
   color: var(--muted);
   text-align: center;
-  margin-top: 24px;
+  max-width: 600px;
+  margin: 24px auto 0;
 }
 
 .pricing__definitions, .pricing__addons {
@@ -1593,6 +1599,10 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 .faq-answer-inner {
   min-height: 0;
   overflow: hidden;
+  padding: 0;
+}
+
+.faq-answer.faq-answer-open .faq-answer-inner {
   padding: 0 24px 24px;
 }
 
@@ -1829,6 +1839,7 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 /* More Services */
 .more-services-section {
   background: var(--tint);
+  padding-bottom: 48px;
 }
 
 .more-services-grid {
@@ -1924,7 +1935,8 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
   font-size: 14.5px;
   color: var(--muted);
   text-align: center;
-  margin-top: 18px;
+  max-width: 600px;
+  margin: 18px auto 0;
 }
 
 .pricing__more-note a {

@@ -73,8 +73,8 @@ export default function Hero() {
           <div className="hero-floating-badge badge-speed">
             <span>⚡</span>
             <div>
-              <strong>48-Hour Delivery</strong>
-              <small>From mockup to live site</small>
+              <strong>48-Hour Mockup</strong>
+              <small>From message to preview</small>
             </div>
           </div>
 
