@@ -4,19 +4,22 @@ import { site, whatsappUrl, generalMessage } from "../data/site.js";
 const navLinks = [
   ["Work", "#demos"],
   ["Services", "#services"],
-  ["More", "#services-more"],
   ["Pricing", "#pricing"],
   ["Process", "#process"],
   ["About", "#about"],
   ["FAQ", "#faq"],
-  ["Contact", "#contact"],
 ];
 
 export default function SiteHeader() {
   const [active, setActive] = useState("");
   const [menuOpen, setMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
+    const handleScroll = () => setIsScrolled(window.scrollY > 20);
+    window.addEventListener("scroll", handleScroll);
+
+    // IntersectionObserver logic for active class...
     const observer = new IntersectionObserver(
       (entries) => {
         const visible = entries
@@ -32,11 +35,14 @@ export default function SiteHeader() {
       if (el) observer.observe(el);
     });
 
-    return () => observer.disconnect();
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      observer.disconnect();
+    };
   }, []);
 
   return (
-    <header className="site-header">
+    <header className={`site-header ${isScrolled ? "scrolled" : ""}`}>
       <div className="container header-inner">
         <a className="wordmark" href="#top" aria-label={`${site.name} home`}>
           <span className="brand-mark">
@@ -44,7 +50,6 @@ export default function SiteHeader() {
           </span>
           <span className="wordmark-text">
             {site.name}
-            <small>WEB DESIGN</small>
           </span>
         </a>
 
