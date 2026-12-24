@@ -242,6 +242,27 @@
   color: #FFFFFF;
 }
 
+.package-card .price-label {
+  color: var(--muted);
+}
+
+.package-card .regular-price {
+  color: var(--muted);
+}
+
+.package-card .package-meta {
+  color: var(--muted);
+}
+
+.package-card .pricing__features li {
+  color: var(--ink);
+}
+
+.package-card .pricing__features .check {
+  color: var(--amber);
+}
+
+/* Popular card overrides - dark background with white/amber text */
 .pricing__card--popular .pricing__features li {
   color: rgba(255, 255, 255, 0.8);
 }
@@ -250,10 +271,17 @@
   color: var(--amber);
 }
 
+.pricing__launch-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
 .pricing__badge {
-  position: absolute;
-  top: 20px;
-  right: 20px;
+  position: relative;
+  margin-bottom: 4px;
   background: var(--amber);
   color: var(--ink);
   font-size: 11px;
@@ -262,6 +290,14 @@
   letter-spacing: 0.05em;
   padding: 4px 12px;
   border-radius: 100px;
+  text-align: center;
+}
+
+.pricing__launch-note {
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+  max-width: 280px;
 }
 
 .package-head {
@@ -407,10 +443,6 @@
     grid-template-columns: 1fr;
   }
 }
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
-  margin-top: 48px;
 }
 
 .compact-service-card {

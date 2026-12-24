@@ -5,7 +5,7 @@ import Reveal from "./Reveal.jsx";
 const formatPrice = (value) => `₹${Number(value).toLocaleString("en-IN")}`;
 
 export default function Pricing() {
-  const { tiers, addOns, note, launchOffer, terms, LAUNCH_SPOTS_LEFT } = site.pricing;
+  const { tiers, addOns, note, launchOffer, terms } = site.pricing;
   const showLaunch = LAUNCH_SPOTS_LEFT > 0;
   const [expanded, setExpanded] = useState({});
 
@@ -28,11 +28,11 @@ export default function Pricing() {
 
         {/* Packages Section */}
         <div className="pricing-content">
-          <div className="launch-badge reveal">
+          <div className="pricing__launch-container reveal">
             <span className="launch-badge-icon">🚀</span>
             <strong className="launch-badge-desc">Launch offer: {LAUNCH_SPOTS_LEFT} spots left</strong>
+            <p className="pricing__launch-note reveal">{launchOffer.description}</p>
           </div>
-          <p className="pricing__launch-note reveal">{launchOffer.description}</p>
 
           <div className="package-grid pricing__grid">
             {tiers.map((tier) => (
