@@ -1,4 +1,4 @@
-import { moreServices, whatsappUrl } from "../data/site.js";
+import { moreServices, compactServices, whatsappUrl } from "../data/site.js";
 import Reveal from "./Reveal.jsx";
 
 const extraIcons = {
@@ -25,7 +25,6 @@ const extraIcons = {
 };
 
 export default function MoreServices() {
-  // Filter out QR Games and Automations
   const displayedServices = moreServices.filter(
     s => s.id !== "qr-games" && s.id !== "automations"
   );
@@ -84,6 +83,27 @@ export default function MoreServices() {
           ))}
         </div>
 
+        {/* Compact Icon Cards (Task 6) */}
+        <div className="compact-services-grid reveal">
+          {compactServices.map((cs) => (
+            <div className="compact-service-card" key={cs.id}>
+              <div className="compact-service-info">
+                <strong>{cs.name}</strong>
+                {cs.desc && <p className="compact-service-desc">{cs.desc}</p>}
+                <span className="compact-service-price">from ₹{cs.price.toLocaleString("en-IN")}</span>
+              </div>
+              <a
+                href={whatsappUrl(cs.waMsg)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="button button-secondary compact-wa-btn"
+              >
+                Ask about this ↗
+              </a>
+            </div>
+          ))}
+        </div>
+
         <p className="more-services-note reveal">
           Also on request: QR customer games and simple automations. Message me for a quote.
         </p>
@@ -91,3 +111,4 @@ export default function MoreServices() {
     </section>
   );
 }
+

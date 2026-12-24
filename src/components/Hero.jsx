@@ -1,4 +1,4 @@
-import { site, generalMessage, whatsappUrl } from "../data/site.js";
+import { site, whatsappUrl } from "../data/site.js";
 
 export default function Hero() {
   const { hero } = site;
@@ -9,7 +9,7 @@ export default function Hero() {
           <p className="eyebrow">
             <span className="eyebrow-dot" /> {hero.trustBadge}
           </p>
-          <h1>Free homepage mockup in 48 hours. Full website in 3 to 14 days.</h1>
+          <h1>Get a mobile-first website that turns Instagram visitors into WhatsApp orders — in 48 hours.</h1>
           <p className="hero-sub">{hero.subhead}</p>
 
           <div className="button-row">
@@ -26,6 +26,14 @@ export default function Hero() {
             </a>
           </div>
 
+          {/* Trust Strip under CTAs */}
+          <div className="hero-trust-strip">
+            <span>✓ Free mockup</span>
+            <span>✓ Fixed prices</span>
+            <span>✓ Same-day WhatsApp replies</span>
+            <span>✓ Based in Mumbai</span>
+          </div>
+
           <div className="chips">
             {["Mobile-First", "Fixed ₹ Pricing", "WhatsApp & Call Buttons", "Concept Demos"].map((item) => (
               <span key={item}>
@@ -36,40 +44,33 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="hero-showcase" aria-label="WhatsApp order conversion simulation preview">
-          <div className="whatsapp-mockup-card">
-            {/* Header */}
-            <div className="wa-card-header">
-              <div className="wa-avatar">
-                <span>☕</span>
+        <div className="hero-showcase" aria-label="Brew and Bliss demo preview">
+          {/* Large device mockup (Phone overlapping laptop) */}
+          <div className="hero-device-pair">
+            <div className="hero-mockup-laptop">
+              <div className="laptop-screen">
+                <img
+                  src="/work/cafe-desktop.webp"
+                  alt="Brew and Bliss desktop preview"
+                  width="500"
+                  height="320"
+                />
               </div>
-              <div className="wa-header-info">
-                <strong>Brew &amp; Bliss Cafe</strong>
-                <small>Online • Direct WhatsApp Order</small>
-              </div>
-              <span className="wa-status-dot" />
+              <div className="laptop-base" />
             </div>
-
-            {/* Chat Body */}
-            <div className="wa-chat-body">
-              <div className="wa-message incoming">
-                <p>Hi! Just tapped the link on your Instagram bio. I’d like to place an order for takeaway: 2x Cappuccino &amp; 1x Walnut Brownie for 5 PM. Can you confirm?</p>
-                <span className="wa-time">4:32 PM</span>
+            <div className="hero-mockup-phone">
+              <div className="phone-screen">
+                <img
+                  src="/work/cafe-mobile.webp"
+                  alt="Brew and Bliss mobile preview"
+                  width="160"
+                  height="330"
+                />
               </div>
-
-              <div className="wa-message outgoing">
-                <p>Order confirmed! ✅ Your table &amp; treats will be ready at 5 PM. See you soon!</p>
-                <span className="wa-time">4:33 PM • Read</span>
-              </div>
-            </div>
-
-            {/* Quick action bar */}
-            <div className="wa-action-bar">
-              <span>💬 Message received via website link</span>
             </div>
           </div>
 
-          {/* Floating Badges */}
+          {/* Floating 48-Hour Mockup Chip */}
           <div className="hero-floating-badge badge-speed">
             <span>⚡</span>
             <div>
@@ -78,11 +79,20 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="hero-floating-badge badge-conversion">
-            <span>📈</span>
-            <div>
-              <strong>Instagram → WhatsApp</strong>
-              <small>Turn profile clicks into orders</small>
+          {/* Shrunken WhatsApp Chat Card */}
+          <div className="whatsapp-mockup-card-mini">
+            <div className="wa-card-header">
+              <div className="wa-avatar"><span>☕</span></div>
+              <div className="wa-header-info">
+                <strong>Brew &amp; Bliss</strong>
+                <small>WhatsApp Order</small>
+              </div>
+            </div>
+            <div className="wa-chat-body">
+              <div className="wa-message incoming">
+                <p>Hi! Tapped your Instagram link. Order for 2x Cappuccino at 5 PM? ☕</p>
+                <span className="wa-time">4:32 PM</span>
+              </div>
             </div>
           </div>
         </div>
@@ -90,3 +100,4 @@ export default function Hero() {
     </section>
   );
 }
+

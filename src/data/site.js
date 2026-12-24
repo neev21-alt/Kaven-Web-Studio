@@ -102,6 +102,32 @@ export const moreServices = [
   }
 ];
 
+// Compact services config for Task 6
+export const compactServices = [
+  {
+    id: "link-bio",
+    name: "Link-in-bio page",
+    price: 1200,
+    icon: "link",
+    waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the Link-in-bio page."
+  },
+  {
+    id: "qr-stand",
+    name: "QR table stand design",
+    price: 1000,
+    icon: "grid",
+    waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the QR table stand design."
+  },
+  {
+    id: "brand-kit",
+    name: "Brand starter kit",
+    desc: "Simple wordmark, colours, fonts, 3 Instagram templates",
+    price: 3000,
+    icon: "pen-tool",
+    waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the Brand starter kit."
+  }
+];
+
 export const site = {
   name: "Kaven Web Studio",
   founder: "Neev Savla",

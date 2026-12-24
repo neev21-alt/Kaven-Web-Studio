@@ -7,6 +7,11 @@ const formatPrice = (value) => `₹${Number(value).toLocaleString("en-IN")}`;
 export default function Pricing() {
   const { tiers, addOns, note, launchOffer, terms } = site.pricing;
   const showLaunch = LAUNCH_SPOTS_LEFT > 0;
+  const [expanded, setExpanded] = useState({});
+
+  const toggleExpand = (id) => {
+    setExpanded(prev => ({ ...prev, [id]: !prev[id] }));
+  };
 
   // Group terms for the table
   const termGroups = [
@@ -30,19 +35,7 @@ export default function Pricing() {
         <div className="section-heading centered reveal">
           <p className="eyebrow">STRAIGHTFORWARD PRICING</p>
           <h2>A good fit for <em>your next step.</em></h2>
-          <p>Clear, fixed packages in ₹. Every project starts with a free homepage mockup.</p>
         </div>
-
-        {/* Launch Slots Counter Badge */}
-        {showLaunch && (
-          <div className="launch-spots-badge reveal" aria-label="Launch offer spots remaining">
-            <span className="launch-badge-icon">🚀</span>
-            <strong>Launch offer: {LAUNCH_SPOTS_LEFT} spot{LAUNCH_SPOTS_LEFT !== 1 ? "s" : ""} left</strong>
-            <span className="launch-badge-desc">
-              20% off for the first 2 clients in exchange for a short honest testimonial.
-            </span>
-          </div>
-        )}
 
         {/* Launch Banner */}
         {showLaunch && (
@@ -98,7 +91,7 @@ export default function Pricing() {
                 Get a Free Mockup <span aria-hidden="true">↗</span>
               </a>
               <ul className="pricing__features">
-                {tier.deliverables.map((line) => (
+                {(expanded[tier.id] ? tier.deliverables : tier.deliverables.slice(0, 5)).map((line) => (
                   <li key={line}>
                     <svg className="check" viewBox="0 0 16 16" aria-hidden="true">
                       <path
@@ -113,6 +106,13 @@ export default function Pricing() {
                     {line}
                   </li>
                 ))}
+                {tier.deliverables.length > 5 && (
+                  <li>
+                    <button className="expand-features" onClick={() => toggleExpand(tier.id)}>
+                      {expanded[tier.id] ? "See fewer features" : "See all features"}
+                    </button>
+                  </li>
+                )}
               </ul>
             </Reveal>
           ))}
