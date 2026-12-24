@@ -5,7 +5,8 @@ import Reveal from "./Reveal.jsx";
 const formatPrice = (value) => `₹${Number(value).toLocaleString("en-IN")}`;
 
 export default function Pricing() {
-  const { tiers, addOns, note, launchOffer, terms } = site.pricing;
+  const { tiers, addOns, note, launchOffer, terms, LAUNCH_SPOTS_LEFT } = site.pricing;
+const showLaunch = LAUNCH_SPOTS_LEFT > 0;
   const [activeTab, setActiveTab] = useState("packages");
   const [expanded, setExpanded] = useState({});
 
@@ -81,7 +82,7 @@ export default function Pricing() {
         {/* Tab panels */}
         <div className="pricing__tab-panels">
           {/* Packages */}
-          <div className={`pricing__panel ${activeTab === "packages" ? "pricing__panel--active" : ""}`} id="panel-packages">
+          <div className={`pricing__panel ${activeTab === "packages" ? "pricing__panel--active" : ""}`} id="panel-packages" hidden={activeTab !== "packages"} role="tabpanel" aria-labelledby="panel-packages-heading">
             <div className="package-grid pricing__grid">
               {tiers.map((tier) => (
                 <Reveal
@@ -149,7 +150,7 @@ export default function Pricing() {
           </div>
 
           {/* Bundles */}
-          <div className={`pricing__panel ${activeTab === "bundles" ? "pricing__panel--active" : ""}`} id="panel-bundles">
+          <div className={`pricing__panel ${activeTab === "bundles" ? "pricing__panel--active" : ""}`} id="panel-bundles" hidden={activeTab !== "bundles"} role="tabpanel" aria-labelledby="panel-bundles-heading">
             <div className="bundles-grid">
               {bundles.map((bundle, index) => (
                 <Reveal as="article" className="bundle-card" key={bundle.name} style={{ animationDelay: `${index * 80}ms` }}>
@@ -190,7 +191,7 @@ export default function Pricing() {
           </div>
 
           {/* Extras and terms */}
-          <div className={`pricing__panel ${activeTab === "terms" ? "pricing__panel--active" : ""}`} id="panel-terms">
+          <div className={`pricing__panel ${activeTab === "terms" ? "pricing__panel--active" : ""}`} id="panel-terms" hidden={activeTab !== "terms"} role="tabpanel" aria-labelledby="panel-terms-heading">
             <div className="pricing__addons reveal">
               <h3>Add-ons and extras</h3>
               <div className="addons__table-wrap">

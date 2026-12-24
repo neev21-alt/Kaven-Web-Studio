@@ -129,7 +129,7 @@ export default function Contact() {
                       value={formState.phone}
                       onChange={handleChange}
                       required
-                    </div>
+                    />
                   </div>
                   <div className="form-group">
                     <label htmlFor="business-type" className="form-label">
@@ -173,9 +173,9 @@ export default function Contact() {
                   Send Message
                 </button>
               </form>
-            </Reveal>
-          )}
-        </div>
+            )}
+          </Reveal>
+        )}
         <span className="contact-decoration" aria-hidden="true">✳</span>
       </div>
     </section>

@@ -1,8 +1,21 @@
-# Kaven Web Studio: portfolio
+# Kaven Web Studio Portfolio
 
-Plain static site (HTML, CSS, JS). No build step, no dependencies.
+**Tech stack:** React 19 / Vite 6 SPA (single-page application)
 
-- Preview locally: `python3 -m http.server 8000` then open http://localhost:8000
-- Deploy: `vercel --prod` from this folder (framework preset: Other, no build command, output directory `.`)
-- Edit prices and text directly in `index.html`.
-- Replace `work/gym-desktop.webp` and `work/gym-mobile.webp` with fresh screenshots of https://ironpeak-gym-demo.vercel.app/ (the current ones still show the old Noida text and the 4.9 rating).
+**Running locally:**
+```
+npm install
+npm run dev     # starts Vite dev server at http://localhost:5173
+npm run build   # builds for production into dist/
+```
+
+**Prices and config:** Edit `src/data/site.js` - the `pricing` and `process` sections control all displayed prices and steps. The `launchOffer` and `pricing.tiers` objects control the pricing table. The `LAUNCH_SPOTS_LEFT = 2` constant limits launch spots.
+
+**Build & deploy:**
+```
+npm run build    # Vite builds to dist/
+```
+The site is a React 19 / Vite 6 SPA with client routing via `useState` + `popstate` (`/privacy`). CSS custom properties include `--ink`, `--cream`, `--teal`, `--amber`, etc.
+
+**Sections (redesign branch `redesign`):**
+- Header, Hero, Marquee, Selected Work, Services (bento grid), Process (scroll line), Pricing (tabs), More Services (compact tiles), About, FAQ (accordion), Contact / Final CTA band, Footer.
