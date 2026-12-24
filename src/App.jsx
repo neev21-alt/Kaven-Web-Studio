@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import SiteHeader from "./components/SiteHeader.jsx";
 import Hero from "./components/Hero.jsx";
+import Marquee from "./components/Marquee.jsx";
 import Services from "./components/Services.jsx";
 import Demos from "./components/Demos.jsx";
 import Process from "./components/Process.jsx";
@@ -54,6 +55,7 @@ export default function App() {
       <SiteHeader />
       <main id="main">
         <Hero />
+        <Marquee />
         <Demos />
         <Services />
         <Process />

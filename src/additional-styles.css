@@ -1,3 +1,46 @@
+/* Marquee Strip (Section 3) */
+.marquee-strip {
+  background: var(--ink);
+  color: var(--on-dark);
+  padding: 18px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.marquee-content {
+  display: inline-flex;
+  gap: 32px;
+  animation: marquee-scroll 35s linear infinite;
+}
+
+.marquee-strip:hover .marquee-content {
+  animation-play-state: paused;
+}
+
+.marquee-item {
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 32px;
+  color: var(--on-dark-soft);
+}
+
+.marquee-dot {
+  color: var(--amber);
+}
+
+@keyframes marquee-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-33.333%); }
+}
+
 /* Header Scroll State */
 .site-header {
   transition: height 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
