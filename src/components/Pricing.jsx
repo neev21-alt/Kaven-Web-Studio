@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { site, generalMessage, whatsappUrl, LAUNCH_SPOTS_LEFT, bundles } from "../data/site.js";
 import Reveal from "./Reveal.jsx";
 
