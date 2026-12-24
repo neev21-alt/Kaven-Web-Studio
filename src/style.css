@@ -150,9 +150,26 @@ h1 em, h2 em {
 .section-heading {
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
+  align-items: flex-start;
   gap: 40px;
   margin-bottom: 48px;
+}
+
+.section-heading > p {
+  margin-top: 32px;
+  max-width: 40ch;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .section-heading {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .section-heading > p {
+    text-align: left;
+    margin-top: 0;
+  }
 }
 
 .section-heading.centered {
