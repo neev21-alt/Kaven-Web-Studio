@@ -1615,9 +1615,73 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 /* ==========================================================================
    9. CONTACT SECTION (DARK PANEL)
    ========================================================================== */
-.contact-section {
-  background: var(--tint);
-  padding: 96px 0;
+.contact-cta-band {
+  background: var(--teal);
+  color: white;
+  padding: 64px 0;
+  text-align: center;
+}
+
+.contact-cta-band .contact-panel {
+  background: transparent;
+  color: white;
+  padding: 32px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.contact-cta-band .contact-text {
+  max-width: 400px;
+  text-align: left;
+  margin-bottom: 24px;
+}
+
+.contact-cta-band .contact-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.contact-cta-band .contact-link,
+.contact-cta-band .contact-whatsapp {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: opacity 0.3s;
+}
+
+.contact-cta-band .contact-link:hover,
+.contact-cta-band .contact-whatsapp:hover {
+  opacity: 0.8;
+}
+
+.contact-cta-band .form-success {
+  color: #065F46;
+  font-weight: 600;
+  margin-top: 16px;
+}
+
+.contact-cta-band .form-error {
+  color: #B91C1C;
+  font-weight: 600;
+  margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+  .contact-cta-band .contact-panel {
+    padding: 24px 16px;
+    grid-template-columns: 1fr;
+  }
+
+  .contact-cta-band .contact-actions {
+    flex-direction: column;
+    align-items: center;
+  }
 }
 
 .contact-panel {

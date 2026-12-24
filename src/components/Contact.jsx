@@ -56,7 +56,7 @@ export default function Contact() {
   const canSubmit = formConnected && formState.name && formState.businessName && formState.phone && formState.businessType;
 
   return (
-    <section className="contact-section section" id="contact" aria-label="Contact Neev Savla">
+    <section className="contact-section contact-cta-band reveal" id="contact" aria-label="Contact Neev Savla">
       <div className="container contact-panel reveal">
         <div className="contact-text">
           <p className="eyebrow">{contact.eyebrow}</p>
@@ -129,7 +129,7 @@ export default function Contact() {
                       value={formState.phone}
                       onChange={handleChange}
                       required
-                    />
+                    </div>
                   </div>
                   <div className="form-group">
                     <label htmlFor="business-type" className="form-label">
@@ -173,9 +173,9 @@ export default function Contact() {
                   Send Message
                 </button>
               </form>
-            )}
-          </Reveal>
-        )}
+            </Reveal>
+          )}
+        </div>
         <span className="contact-decoration" aria-hidden="true">✳</span>
       </div>
     </section>
