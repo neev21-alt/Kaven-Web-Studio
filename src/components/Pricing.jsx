@@ -170,7 +170,7 @@ export default function Pricing() {
           </div>
 
           <div className="pricing__definitions reveal">
-            <h3>What’s included &amp; terms</h3>
+            <h3>What's included &amp; terms</h3>
             <div className="definitions__wrap">
               <table className="definitions__table">
                 <thead>
