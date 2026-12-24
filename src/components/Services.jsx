@@ -42,7 +42,18 @@ const serviceIcons = {
   ),
 };
 
+const bentoLayout = [
+  { span: 1, id: "mobile-first" },
+  { span: 1, id: "whatsapp-call" },
+  { span: 2, id: "google-maps" },
+  { span: 1, id: "seo" },
+  { span: 1, id: "menu" },
+  { span: 1, id: "launch" },
+];
+
 export default function Services() {
+  const layoutById = Object.fromEntries(bentoLayout.map((item) => [item.id, item.span]));
+
   return (
     <section className="services-section section" id="services" aria-label="Services offered">
       <div className="container">
@@ -59,17 +70,22 @@ export default function Services() {
           </p>
         </div>
 
-        <div className="services-grid">
-          {site.services.map((service, index) => (
-            <Reveal as="article" className="service-card" key={service.title}>
-              <div className="service-card-top">
-                <span className="service-icon">{serviceIcons[service.icon] || serviceIcons.phone}</span>
-                <span className="service-number">0{index + 1}</span>
-              </div>
-              <h3>{service.title}</h3>
-              <p>{service.desc}</p>
-            </Reveal>
-          ))}
+        <div className="bento-grid">
+          {site.services.map((service, index) => {
+            const gridColumnEnd = layoutById[service.title.toLowerCase().replace(/\s+/g, "-")];
+            const columnSpan = gridColumnEnd || 1;
+
+            return (
+              <Reveal as="article" className="bento-tile" key={service.title} style={{ gridColumnEnd: `span ${columnSpan}` }}>
+                <div className="bento-icon">{serviceIcons[service.icon] || serviceIcons.phone}</div>
+                <h3 className="bento-title">{service.title}</h3>
+                <p className="bento-desc">{service.desc}</p>
+                <a className="bento-wa-btn" href={`https://wa.me/919011713499?text=${encodeURIComponent("Hi Kaven Web Studio, I saw your portfolio and I’m interested in " + service.title)}`} target="_blank" rel="noreferrer">
+                  Ask about this ↗
+                </a>
+              </Reveal>
+            );
+          })}
         </div>
       </div>
     </section>
