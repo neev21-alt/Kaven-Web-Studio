@@ -286,8 +286,157 @@
   color: var(--on-dark);
 }
 
-/* Compact Icon Cards (Task 6) */
-.compact-services-grid {
+/* Pricing tabs */
+.pricing__tabs {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 48px;
+  justify-content: center;
+}
+
+.pricing__tab {
+  background: none;
+  border: none;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 12px 24px;
+  border-radius: 100px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.pricing__tab:hover {
+  color: var(--ink);
+}
+
+.pricing__tab--active {
+  color: var(--ink);
+  background: var(--tint);
+}
+
+.pricing__panel {
+  margin-top: 48px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.pricing__panel h3 {
+  margin-bottom: 24px;
+}
+
+.pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.pricing__panel h3 {
+  margin-bottom: 24px;
+}
+
+.pricing__panel table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pricing__panel th,
+.pricing__panel td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+.pricing__panel th {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.pricing__panel td {
+  font-weight: 500;
+}
+
+.pricing__panel .price-col {
+  text-align: right;
+}
+
+.pricing__panel .addon-price-badge {
+  color: var(--teal);
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.pricing__panel .bundles-note {
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.pricing__panel .bundle-card {
+  min-height: 360px;
+}
+
+.pricing__panel .bundle-pricing {
+  margin-top: 24px;
+}
+
+.pricing__panel .bundle-separate {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.pricing__panel .separate-price {
+  text-decoration: line-through;
+  color: var(--on-dark-soft);
+  font-size: 18px;
+}
+
+.pricing__panel .bundle-total {
+  font-size: 18px;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+.pricing__panel .bundle-price {
+  font-weight: 800;
+  font-size: 24px;
+  color: var(--ink);
+}
+
+/* Equal-height cards */
+.pricing__grid > .reveal {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.pricing__grid > .reveal > .package-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+@media (max-width: 900px) {
+  .pricing__tabs {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .pricing__tab {
+    padding: 10px 16px;
+  }
+
+  .pricing__panel {
+    margin-top: 32px;
+  }
+
+  .pricing__grid {
+    grid-template-columns: 1fr;
+  }
+}
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 20px;
