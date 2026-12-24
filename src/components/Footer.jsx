@@ -44,7 +44,6 @@ export default function Footer() {
           Made by Neev in Mumbai <span aria-hidden="true">↑</span>
         </a>
       </div>
-
       <div className="container footer-bottom">
         <span>{site.footer.copyright} · All rights reserved.</span>
         <span>{site.footer.tagline}</span>
