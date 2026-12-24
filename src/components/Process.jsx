@@ -17,13 +17,16 @@ export default function Process() {
           <p>You’ll always know what’s happening, what I need from you, and what comes next.</p>
         </div>
 
+        {/* Line that draws on scroll */}
+        <div className="process-line" aria-hidden="true"></div>
+
         {/* Pre-Mockup Requirement Callout */}
         <div className="process-prereq reveal">
           <p>{prereq}</p>
         </div>
 
-        {/* 4 Steps Grid */}
-        <div className="process-grid">
+        {/* 4 Steps with line */}
+        <div className="process-steps">
           {steps.map((step) => (
             <Reveal className="process-step" key={step.step}>
               <span className="process-number">0{step.step}</span>
