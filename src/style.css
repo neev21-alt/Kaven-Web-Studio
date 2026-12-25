@@ -1,8 +1,0 @@
-/* All design, custom styling, and animations removed per user request */
-* { box-sizing: border-box; }
-body { font-family: sans-serif; margin: 20px; line-height: 1.5; }
-img { max-width: 100%; height: auto; }
-section { margin-bottom: 40px; padding: 20px; border-bottom: 1px solid #ccc; }
-nav { margin-bottom: 20px; }
-nav a { margin-right: 15px; }
-.container { max-width: 800px; margin: 0 auto; }
