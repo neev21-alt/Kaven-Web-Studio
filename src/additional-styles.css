@@ -219,7 +219,16 @@
 }
 
 .pricing__bundles {
-  margin-top: 64px;
+  margin-top: 80px;
+}
+
+.section-subheading {
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 32px;
+  text-align: center;
 }
 
 .bundles-grid {

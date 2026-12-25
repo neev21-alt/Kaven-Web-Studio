@@ -101,8 +101,8 @@ export default function Pricing() {
         </div>
 
         {/* Bundles Section */}
-        <div className="pricing-content pricing-bundles-section">
-          <h3>Bundles</h3>
+        <div className="pricing-content pricing__bundles">
+          <h3 className="section-subheading">Bundles &amp; savings</h3>
           <div className="bundles-grid">
             {bundles.map((bundle, index) => (
               <Reveal as="article" className="bundle-card" key={bundle.name} style={{ animationDelay: `${index * 80}ms` }}>
