@@ -1640,24 +1640,45 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 
 .contact-cta-band .contact-actions {
   display: flex;
-  gap: 20px;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin-top: 20px;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-end;
+  margin-top: 0;
 }
 
-.contact-cta-band .contact-link,
 .contact-cta-band .contact-whatsapp {
-  color: white;
-  text-decoration: none;
-  font-weight: 600;
+  background: #FFFFFF;
+  color: var(--teal);
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-weight: 700;
   font-size: 16px;
-  transition: opacity 0.3s;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.contact-cta-band .contact-link:hover,
 .contact-cta-band .contact-whatsapp:hover {
-  opacity: 0.8;
+  background: var(--cream);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+.contact-cta-band .contact-link {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.2s ease;
+}
+
+.contact-cta-band .contact-link:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .contact-cta-band .form-success {
