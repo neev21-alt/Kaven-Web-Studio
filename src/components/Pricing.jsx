@@ -28,10 +28,12 @@ export default function Pricing() {
 
         {/* Packages Section */}
         <div className="pricing-content">
-          <div className="pricing__launch-container reveal">
-            <span className="launch-badge-icon">🚀</span>
-            <strong className="launch-badge-desc">Launch offer: {LAUNCH_SPOTS_LEFT} spots left</strong>
-            <p className="pricing__launch-note reveal">{launchOffer.description}</p>
+          <div className="pricing__banner reveal">
+            <div className="pricing__banner-left">
+              <span className="pricing__banner-label">🚀 Launch offer</span>
+              <strong className="pricing__banner-prices">{LAUNCH_SPOTS_LEFT} spots left</strong>
+            </div>
+            <p className="pricing__banner-desc">{launchOffer.description}</p>
           </div>
 
           <div className="package-grid pricing__grid">
