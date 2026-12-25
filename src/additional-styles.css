@@ -236,6 +236,12 @@
   border-radius: 20px;
   display: flex;
   flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bundle-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(23, 33, 43, 0.1);
 }
 
 .bundle-head { margin-bottom: 20px; }

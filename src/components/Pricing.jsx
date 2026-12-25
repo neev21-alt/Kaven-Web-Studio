@@ -132,9 +132,9 @@ export default function Pricing() {
                   href={whatsappUrl(bundle.waMsg)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn btn-secondary bundle-wa-btn"
+                  className="button button-primary bundle-wa-btn"
                 >
-                  Get this bundle ↗
+                  Get this bundle <span aria-hidden="true">↗</span>
                 </a>
               </Reveal>
             ))}
