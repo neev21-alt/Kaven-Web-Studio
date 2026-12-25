@@ -42,9 +42,6 @@ const serviceIcons = {
   ),
 };
 
-// Bento grid spans: rows are [1, 1, 2, 1, 1, 1]
-const bentoSpans = [1, 1, 2, 1, 1, 1];
-
 export default function Services() {
   return (
     <section className="services-section section" id="services" aria-label="Services offered">
@@ -63,12 +60,11 @@ export default function Services() {
         </div>
 
         <div className="bento-grid">
-          {site.services.map((service, index) => (
+          {site.services.map((service) => (
             <Reveal
               as="article"
               className="bento-tile"
               key={service.title}
-              style={{ gridColumnEnd: `span ${bentoSpans[index]}` }}
             >
               <div className="bento-icon">{serviceIcons[service.icon] || serviceIcons.phone}</div>
               <h3 className="bento-title">{service.title}</h3>
