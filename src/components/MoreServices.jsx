@@ -59,6 +59,7 @@ export default function MoreServices() {
       name: s.name,
       price: s.price,
       desc: s.desc,
+      inclusions: s.inclusions,
       waMsg: s.waMsg,
       hasDemo: s.hasDemo,
       demoLink: s.demoLink,
@@ -68,6 +69,7 @@ export default function MoreServices() {
       name: s.name,
       price: `from ${formatPrice(s.price)}`,
       desc: s.desc,
+      inclusions: s.inclusions,
       waMsg: s.waMsg,
     })),
   ];
@@ -95,6 +97,16 @@ export default function MoreServices() {
               <div className="compact-service-info">
                 <strong>{service.name}</strong>
                 {service.desc && <p className="compact-service-desc">{service.desc}</p>}
+                {service.inclusions && (
+                  <ul className="compact-service-list">
+                    {service.inclusions.map((inc, i) => (
+                      <li key={i}>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        {inc}
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 <span className="compact-service-price">{service.price}</span>
               </div>
               <div className="compact-service-actions">

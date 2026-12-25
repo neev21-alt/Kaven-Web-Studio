@@ -108,6 +108,13 @@ export const compactServices = [
     id: "link-bio",
     name: "Link-in-bio page",
     price: 1200,
+    desc: "Custom mobile landing page for Instagram and socials with all your important links in one tap.",
+    inclusions: [
+      "Custom mobile landing page",
+      "WhatsApp & call buttons",
+      "Social & menu links",
+      "Printable QR code option"
+    ],
     icon: "link",
     waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the Link-in-bio page."
   },
@@ -115,14 +122,27 @@ export const compactServices = [
     id: "qr-stand",
     name: "QR table stand design",
     price: 1000,
+    desc: "Ready-to-print table tent or sticker design with your QR menu link for cafe tables and counters.",
+    inclusions: [
+      "Ready-to-print PDF design file",
+      "Table tent / stand layout",
+      "1 round of revisions",
+      "Quick delivery"
+    ],
     icon: "grid",
     waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the QR table stand design."
   },
   {
     id: "brand-kit",
     name: "Brand starter kit",
-    desc: "Simple wordmark, colours, fonts, 3 Instagram templates",
     price: 3000,
+    desc: "Simple wordmark logo, brand colours, typography rules, and 3 custom Instagram post templates.",
+    inclusions: [
+      "Simple text wordmark logo",
+      "Brand colour palette & fonts",
+      "3 custom Instagram templates",
+      "1 round of revisions"
+    ],
     icon: "pen-tool",
     waMsg: "Hi Kaven Web Studio, I saw your portfolio and I'm interested in the Brand starter kit."
   }

@@ -795,12 +795,27 @@ input, textarea, select {
   color: var(--teal);
   font-size: 16px;
 }
-.compact-wa-btn {
+.compact-service-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+  display: grid;
+  gap: 8px;
+}
+.compact-service-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
   font-size: 14px;
-  padding: 10px 16px;
-  background: var(--teal);
-  color: white;
-  border-radius: 6px;
+  line-height: 1.4;
+  color: #374151;
+}
+.compact-service-list svg {
+  width: 16px;
+  height: 16px;
+  color: var(--teal);
+  flex-shrink: 0;
+  margin-top: 2px;
 }
 
 /* FAQ Accordion (Section 10) */
