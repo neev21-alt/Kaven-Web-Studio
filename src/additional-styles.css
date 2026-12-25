@@ -437,11 +437,6 @@
     grid-template-columns: 1fr;
   }
 }
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
-  margin-top: 48px;
-}
 
 .compact-service-card {
   background: var(--cream);
@@ -756,6 +751,17 @@ input, textarea, select {
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 20px;
   margin-top: 48px;
+}
+
+.compact-service-icon {
+  width: 48px;
+  height: 48px;
+  color: var(--teal);
+  margin-bottom: 16px;
+}
+.compact-service-icon svg {
+  width: 100%;
+  height: 100%;
 }
 
 .compact-service-card {
