@@ -1,4 +1,4 @@
-import { site, whatsappUrl } from "../data/site.js";
+import { site } from "../data/site.js";
 
 export default function Hero() {
   const { hero } = site;
@@ -6,7 +6,10 @@ export default function Hero() {
     <section className="hero" id="top">
       <div className="container hero-grid">
         <div className="hero-copy">
-          <h1>Free homepage mockup in 48 hours. Full website in 3 to 14 days.</h1>
+          <p className="eyebrow">
+            <span className="eyebrow-dot" /> {hero.trustBadge}
+          </p>
+          <h1>Get a mobile-first website that turns Instagram visitors into WhatsApp orders — in 48 hours.</h1>
           <p className="hero-sub">{hero.subhead}</p>
 
           <div className="button-row">
@@ -16,53 +19,74 @@ export default function Hero() {
               target="_blank"
               rel="noreferrer"
             >
-              Get a Free Mockup on WhatsApp <span aria-hidden="true">↗</span>
+              {hero.ctaPrimary.label} <span aria-hidden="true">↗</span>
             </a>
             <a className="button button-outline" href={hero.ctaSecondary.href}>
-              See Live Demos <span aria-hidden="true">↓</span>
+              {hero.ctaSecondary.label} <span aria-hidden="true">↓</span>
             </a>
           </div>
 
-          <div className="hero-trust-line">
-            Free mockup · Fixed prices · Same-day WhatsApp replies · Based in Mumbai
+          <div className="chips">
+            {["Mobile-First", "Fixed ₹ Pricing", "WhatsApp & Call Buttons", "Concept Demos"].map((item) => (
+              <span key={item}>
+                <i aria-hidden="true" />
+                {item}
+              </span>
+            ))}
           </div>
         </div>
 
-        <div className="hero-showcase" aria-label="Brew and Bliss demo preview">
-          {/* Large device composition (Phone over laptop) */}
-          <div className="hero-device-composition">
-            <div className="hero-mockup-laptop">
-              <div className="laptop-screen">
-                <img
-                  src="/work/cafe-desktop.webp"
-                  alt="Brew and Bliss desktop preview"
-                  width="500"
-                  height="320"
-                />
+        <div className="hero-showcase" aria-label="WhatsApp order conversion simulation preview">
+          <div className="whatsapp-mockup-card">
+            {/* Header */}
+            <div className="wa-card-header">
+              <div className="wa-avatar">
+                <span>☕</span>
               </div>
-              <div className="laptop-base" />
+              <div className="wa-header-info">
+                <strong>Brew &amp; Bliss Cafe</strong>
+                <small>Online • Direct WhatsApp Order</small>
+              </div>
+              <span className="wa-status-dot" />
             </div>
-            <div className="hero-mockup-phone">
-              <div className="phone-screen">
-                <img
-                  src="/work/cafe-mobile.webp"
-                  alt="Brew and Bliss mobile preview"
-                  width="160"
-                  height="330"
-                />
+
+            {/* Chat Body */}
+            <div className="wa-chat-body">
+              <div className="wa-message incoming">
+                <p>Hi! Just tapped the link on your Instagram bio. I’d like to place an order for takeaway: 2x Cappuccino &amp; 1x Walnut Brownie for 5 PM. Can you confirm?</p>
+                <span className="wa-time">4:32 PM</span>
               </div>
+
+              <div className="wa-message outgoing">
+                <p>Order confirmed! ✅ Your table &amp; treats will be ready at 5 PM. See you soon!</p>
+                <span className="wa-time">4:33 PM • Read</span>
+              </div>
+            </div>
+
+            {/* Quick action bar */}
+            <div className="wa-action-bar">
+              <span>💬 Message received via website link</span>
             </div>
           </div>
 
-          {/* One small floating chip */}
-          <div className="hero-floating-chip">
+          {/* Floating Badges */}
+          <div className="hero-floating-badge badge-speed">
             <span>⚡</span>
-            <strong>48-Hour Mockup</strong>
+            <div>
+              <strong>48-Hour Delivery</strong>
+              <small>From mockup to live site</small>
+            </div>
+          </div>
+
+          <div className="hero-floating-badge badge-conversion">
+            <span>📈</span>
+            <div>
+              <strong>Instagram → WhatsApp</strong>
+              <small>Turn profile clicks into orders</small>
+            </div>
           </div>
         </div>
       </div>
     </section>
   );
 }
-
-
