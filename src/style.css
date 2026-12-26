@@ -1883,15 +1883,9 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
   }
 }
 
-.js-motion .reveal {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
-}
-
-.js-motion .reveal.is-visible {
+.reveal {
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
 }
 
 .services-grid > .reveal:nth-child(2),
