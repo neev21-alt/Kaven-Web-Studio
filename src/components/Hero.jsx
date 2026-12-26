@@ -9,7 +9,7 @@ export default function Hero() {
           <p className="eyebrow">
             <span className="eyebrow-dot" /> {hero.trustBadge}
           </p>
-          <h1>Get a mobile-first website that turns Instagram visitors into WhatsApp orders — in 48 hours.</h1>
+          <h1>{hero.headline}</h1>
           <p className="hero-sub">{hero.subhead}</p>
 
           <div className="button-row">

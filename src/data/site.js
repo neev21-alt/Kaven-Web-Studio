@@ -168,7 +168,7 @@ export const site = {
   },
 
   hero: {
-    headline: "Get a mobile-first website that turns Instagram visitors into WhatsApp orders — in 48 hours.",
+    headline: "Free homepage mockup in 48 hours. Full website in 3 to 14 days.",
     subhead: "I build fast, clean, mobile-first websites for cafes, gyms, salons and coaching classes in Mumbai. Customers find your hours, menu, and location in seconds — then message you in one tap.",
     ctaPrimary: {
       label: "Get a Free Mockup on WhatsApp",
@@ -246,7 +246,7 @@ export const site = {
     steps: [
       { step: 1, title: "Free Mockup", desc: "Share your business details and I'll design a custom homepage mockup within 48 hours." },
       { step: 2, title: "Approve and Pay 50%", desc: "Once you approve the mockup and scope, you pay 50% advance to start the build." },
-      { step: 3, title: "Build in 3 to 5 Days", desc: "I build the full site with smooth animations, mobile optimization, and your revision rounds." },
+      { step: 3, title: "Build in 3 to 14 Days", desc: "I build the full site with smooth animations, mobile optimization, and your revision rounds." },
       { step: 4, title: "Final 50% and Launch", desc: "After your final review and remaining payment, your website goes live on your custom domain." },
     ],
     goodToKnow: [
