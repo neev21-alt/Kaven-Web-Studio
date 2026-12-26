@@ -1,9 +1,9 @@
 /* Selected Work Sticky Split Layout (Section 4) */
 .work-sticky-container {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 48px;
-  align-items: start;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
   position: relative;
 }
 
