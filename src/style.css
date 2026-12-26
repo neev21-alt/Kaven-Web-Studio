@@ -781,15 +781,11 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 .device-pair {
   position: relative;
   width: 100%;
-  max-width: 500px; /* Reduced from 680px to be more contained */
+  max-width: 500px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 10px; /* Reduced padding */
-}
-
-.js-motion .work-card.is-visible .demo-mockup-showcase {
-  animation: hero-mockup-rise 0.7s ease-out 120ms both;
+  padding: 10px;
 }
 
 @keyframes laptop-float {
