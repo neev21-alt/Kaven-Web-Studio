@@ -5,7 +5,7 @@
 **Running locally:**
 ```
 npm install
-npm run dev     # starts Vite dev server at http://localhost:5173
+npm run dev     # starts Vite dev server at http://localhost:5176
 npm run build   # builds for production into dist/
 ```
 
