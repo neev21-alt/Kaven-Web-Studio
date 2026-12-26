@@ -18,4 +18,4 @@ npm run build    # Vite builds to dist/
 The site is a React 19 / Vite 6 SPA with client routing via `useState` + `popstate` (`/privacy`). CSS custom properties include `--ink`, `--cream`, `--teal`, `--amber`, etc.
 
 **Sections (redesign branch `redesign`):**
-- Header, Hero, Marquee, Selected Work, Services (bento grid), Process (scroll line), Pricing (tabs), More Services (compact tiles), About, FAQ (accordion), Contact / Final CTA band, Footer.
+- Header, Hero, Marquee, Selected Work, Services (bento grid), Process (scroll line), Pricing (tabs), More Services (compact tiles), About, FAQ (accordion), Contact / Final CTA band, Footer.// Force Vercel redeploy 1798277907
