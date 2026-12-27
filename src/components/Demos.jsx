@@ -67,6 +67,16 @@ export default function Demos() {
                 <p className="demo-card__shows">
                   <strong>What this sample shows:</strong> {demo.whatThisShows}
                 </p>
+                {demo.caseSummary && (
+                  <dl className="demo-case-summary">
+                    <dt>Problem</dt>
+                    <dd>{demo.caseSummary.problem}</dd>
+                    <dt>Built</dt>
+                    <dd>{demo.caseSummary.built}</dd>
+                    <dt>Goal</dt>
+                    <dd>{demo.caseSummary.goal}</dd>
+                  </dl>
+                )}
                 <a
                   className="button button-primary demo-live-button"
                   href={demo.link}

@@ -226,6 +226,11 @@ export const site = {
       link: "https://brew-and-bliss-cafe-tau.vercel.app/",
       whatThisShows: "Categorized menu with ₹ prices, Google Maps directions, and one-tap WhatsApp ordering.",
       description: "A warm, mobile-first cafe concept with full menu, hours and direct contact paths.",
+      caseSummary: {
+        problem: "Customers couldn't find the menu, hours or location quickly.",
+        built: "A mobile-first site with a categorised menu, map and one-tap WhatsApp ordering.",
+        goal: "Turn Instagram visitors into WhatsApp orders."
+      }
     },
     {
       id: "gym",
@@ -238,8 +243,28 @@ export const site = {
       link: "https://ironpeak-gym-demo.vercel.app/",
       whatThisShows: "Membership tiers, weekly timetable, facility tour, and WhatsApp trial booking.",
       description: "A bold, high-contrast fitness club site built to turn visitors into trial gym members.",
+      caseSummary: {
+        problem: "Visitors couldn't see plans or timings and didn't know how to book a trial.",
+        built: "A bold site with membership tiers, a timetable and WhatsApp trial booking.",
+        goal: "Turn visitors into trial members."
+      }
     },
   ],
+
+  fitCheck: {
+    bestFor: [
+      "Cafes and restaurants that need a menu and WhatsApp orders",
+      "Gyms and fitness studios that want trial bookings",
+      "Salons, coaching classes and local shops",
+      "Owners who want fixed prices and a clear timeline"
+    ],
+    notFor: [
+      "Custom web apps or software",
+      "Large e-commerce stores with hundreds of products",
+      "Projects that need a big team or a long contract",
+      "Anyone who wants a full site delivered in 48 hours (the free mockup takes 48 hours, the full website takes 3 to 14 days)"
+    ]
+  },
 
   process: {
     prereq: "To start your free mockup I need your business name, 2-3 photos or your Instagram link, and your menu or plan list.",
@@ -347,7 +372,7 @@ export const site = {
   faqs: [
     {
       q: "How long does a website take to build?",
-      a: "A 1-page Starter website takes 3 to 5 days. A multi-page Standard site takes 7 to 10 days once I have your photos, menu, and content.",
+      a: "A 1-page Starter website takes 3 to 5 days. A multi-page Standard site takes 7 to 10 days. Premium takes 10 to 14 days once I have your photos, menu, and content.",
     },
     {
       q: "How does payment work?",
@@ -372,6 +397,22 @@ export const site = {
     {
       q: "Do QR games and automations have fixed prices?",
       a: "No. They depend on what you need, so I give you a clear quote after a short chat.",
+    },
+    {
+      q: "How much does a website cost in India for a small business?",
+      a: "My fixed prices are Starter ₹7,500, Standard ₹15,000 and Premium ₹25,000. Domain and hosting are paid separately. You get a free homepage mockup before you pay anything.",
+    },
+    {
+      q: "Do I need a website if I already have Instagram?",
+      a: "Instagram is great for showing your work, but a website lets people find your menu, hours, prices and location on Google, and message you in one tap.",
+    },
+    {
+      q: "Should I get a full website or just a QR menu?",
+      a: "If you only need customers to see your menu, a QR menu (₹2,500) is enough. If you also want Google visibility, multiple pages and direct orders or bookings, choose a website. You can start with the QR menu and add a website later.",
+    },
+    {
+      q: "What do you need from me to start?",
+      a: "Your business name, 2 to 3 photos or your Instagram link, and your menu or plan list. That is enough for the free mockup.",
     },
   ],
 

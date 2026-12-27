@@ -5,6 +5,7 @@ import Marquee from "./components/Marquee.jsx";
 import Services from "./components/Services.jsx";
 import Demos from "./components/Demos.jsx";
 import Process from "./components/Process.jsx";
+import FitCheck from "./components/FitCheck.jsx";
 import Pricing from "./components/Pricing.jsx";
 import MoreServices from "./components/MoreServices.jsx";
 import About from "./components/About.jsx";
@@ -36,6 +37,7 @@ export default function App() {
         <Demos />
         <Services />
         <Process />
+        <FitCheck />
         <Pricing />
         <MoreServices />
         <About />
