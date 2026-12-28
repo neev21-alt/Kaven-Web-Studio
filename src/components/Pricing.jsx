@@ -48,16 +48,14 @@ export default function Pricing() {
                   <span className="pricing__plan-name">{tier.name}</span>
                 </div>
                 <div className="pricing__price-wrap">
-                  {tier.launchPrice && (
+                  <div className="price-row regular-price-row">
+                    <strong className="pricing__price">{formatPrice(tier.price)}</strong>
+                  </div>
+                  {showLaunch && tier.launchPrice && (
                     <div className="price-row launch-price-row">
-                      <span className="price-label">Launch price:</span>
-                      <strong className="pricing__price launch-price">{formatPrice(tier.launchPrice)}</strong>
+                      <span className="price-label launch-price">Launch price: <strong className="pricing__price launch-price">{formatPrice(tier.launchPrice)}</strong> {LAUNCH_SPOTS_LEFT > 0 && `(first ${LAUNCH_SPOTS_LEFT} clients)`}</span>
                     </div>
                   )}
-                  <div className="price-row regular-price-row">
-                    <span className="price-label">Regular price:</span>
-                    <strong className="pricing__price regular-price">{formatPrice(tier.price)}</strong>
-                  </div>
                 </div>
                 <p className="pricing__period">One-time payment</p>
                 <p className="package-meta">
