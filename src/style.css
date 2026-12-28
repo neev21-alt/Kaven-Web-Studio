@@ -1582,15 +1582,22 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 }
 
 .faq-item {
-  background: var(--cream);
+  background: #FFFFFF;
   border: 1px solid var(--line);
-  border-radius: 20px;
+  border-radius: 16px;
   overflow: hidden;
-  transition: box-shadow 0.25s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  margin-bottom: 12px;
 }
 
 .faq-item:hover {
-  box-shadow: 0 8px 24px rgba(23, 33, 43, 0.06);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(23, 33, 43, 0.08);
+  border-color: rgba(31, 122, 112, 0.3);
+}
+
+.faq-item:last-child {
+  margin-bottom: 0;
 }
 
 .faq-item h3 {

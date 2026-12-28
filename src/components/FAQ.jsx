@@ -9,7 +9,7 @@ export default function FAQ() {
     <section className="faq-section section" id="faq" aria-label="Frequently asked questions">
       <div className="container faq-layout">
         <div className="faq-intro reveal">
-          <p className="eyebrow">COMMON QUESTIONS</p>
+          <p className="eyebrow enhanced">COMMON QUESTIONS</p>
           <h2>A few things you might <em>wonder.</em></h2>
           <p>Have a question not answered here? Send a quick WhatsApp message and ask away.</p>
           <a
