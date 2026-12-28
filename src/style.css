@@ -127,6 +127,42 @@ h1 em, h2 em {
   font-weight: 500;
 }
 
+.hero-copy {
+  animation: hero-fade-in 0.8s ease-out 0.3s both;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+@keyframes hero-fade-in {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.eyebrow {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: var(--tint);
+  border-radius: 999px;
+  border: 1px solid var(--line);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: var(--teal);
+  border-radius: 50%;
+}
+
 .eyebrow {
   margin: 0 0 16px;
   color: var(--teal);
@@ -1059,6 +1095,19 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 .packages-section {
   background: var(--cream);
   padding: 96px 0;
+  position: relative;
+}
+
+.pricing-section-divider {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  background: var(--teal);
+  border-radius: 2px;
+  z-index: 1;
 }
 
 .pricing__banner {

@@ -26,10 +26,10 @@ export default function Process() {
         </div>
 
         {/* 4 Steps with line */}
-        <div className="process-steps">
+        <div className="process-steps enhanced">
           {steps.map((step) => (
-            <Reveal className="process-step" key={step.step}>
-              <span className="process-number">0{step.step}</span>
+            <Reveal className="process-step enhanced" key={step.step}>
+              <span className="process-number enhanced">0{step.step}</span>
               <h3>{step.title}</h3>
               <p>{step.desc}</p>
             </Reveal>

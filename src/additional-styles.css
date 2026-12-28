@@ -889,3 +889,277 @@ input, textarea, select {
     padding-top: 12px;
   }
 }
+
+/* ============================================================
+   REDesign Enhancements for Hero, Services, Process, Demos
+   ============================================================ */
+
+/* Enhanced Hero Section - decorative circle */
+.hero::after {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 300px;
+  height: 300px;
+  background: var(--teal);
+  opacity: 0.05;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.eyebrow.enhanced {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  padding: 6px 16px;
+  background: var(--tint);
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.eyebrow.enhanced::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: var(--teal);
+  border-radius: 50%;
+}
+
+.eyebrow.enhanced:hover {
+  transform: translateY(-2px);
+}
+
+.hero-copy {
+  animation: hero-fade-in 0.8s ease-out 0.3s both;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+@keyframes hero-fade-in {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Enhanced Services Cards */
+.bento-tile.enhanced {
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bento-tile.enhanced:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(23, 33, 43, 0.08);
+  border-color: rgba(31, 122, 112, 0.3);
+}
+
+.bento-icon.enhanced {
+  width: 48px;
+  height: 48px;
+  color: var(--teal);
+  margin-bottom: 16px;
+  transition: transform 0.3s ease;
+}
+
+.bento-tile.enhanced:hover .bento-icon {
+  transform: scale(1.1);
+}
+
+.bento-title.enhanced {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 8px;
+  font-family: var(--display);
+}
+
+.bento-desc.enhanced {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.6;
+  flex: 1;
+  margin-bottom: 16px;
+}
+
+.bento-wa-btn.enhanced {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--teal);
+  text-decoration: none;
+  transition: color 0.2s ease;
+  padding: 0;
+  min-height: 36px;
+}
+
+.bento-wa-btn.enhanced:hover {
+  color: var(--teal-hover);
+  text-decoration: underline;
+}
+
+/* Enhanced Process Steps */
+.process-steps.enhanced {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.process-step.enhanced {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.process-step.enhanced:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(23, 33, 43, 0.08);
+}
+
+.process-number.enhanced {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  margin-bottom: 8px;
+  box-shadow: 0 4px 12px rgba(31, 122, 112, 0.2);
+}
+
+.process-step.enhanced h3 {
+  font-size: 18px;
+  color: var(--ink);
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 700;
+}
+
+.process-step.enhanced p {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Enhanced Demo Showcase */
+.work-card.enhanced,
+.work-card-reverse.enhanced {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(23, 33, 43, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 32px;
+}
+
+.work-card.enhanced:hover,
+.work-card-reverse.enhanced:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(23, 33, 43, 0.1);
+}
+
+.demo-mockup-showcase {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  position: relative;
+}
+
+.demo-mockup-laptop {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.laptop-screen {
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 16/10;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  background: #FFFFFF;
+}
+
+.demo-mockup-laptop .laptop-base {
+  width: 80px;
+  height: 16px;
+  background: #333;
+  border-radius: 4px;
+  margin-top: 12px;
+}
+
+.visual-index {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 12px;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.9);
+  padding: 4px 10px;
+  border-radius: 8px;
+  backdrop-filter: blur(4px);
+}
+
+.demo-card__title.enhanced {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 8px;
+  font-family: var(--display);
+}
+
+.demo-card__desc.enhanced {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0 0 12px;
+}
+
+.demo-live-button {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: transform 0.2s ease;
+}
+
+.demo-live-button:hover {
+  transform: translateY(-2px);
+}

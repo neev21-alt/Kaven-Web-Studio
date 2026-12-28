@@ -16,6 +16,7 @@ export default function Pricing() {
   return (
     <section className="packages-section section" id="pricing" aria-label="Website packages and pricing">
       <div className="container">
+        <div className="pricing-section-divider" />
         <div className="section-heading centered reveal">
           <div>
             <p className="eyebrow">Straightforward pricing</p>

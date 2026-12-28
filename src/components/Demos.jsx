@@ -22,7 +22,7 @@ export default function Demos() {
           {site.demos.map((demo, index) => (
             <Reveal
               as="article"
-              className={`work-card ${index % 2 === 1 ? "work-card-reverse" : ""}`}
+              className={`work-card enhanced ${index % 2 === 1 ? "work-card-reverse" : ""}`}
               key={demo.id}
             >
               <div className={`work-visual work-${demo.kind}`}>
@@ -61,9 +61,9 @@ export default function Demos() {
               </div>
 
               <div className="work-info">
-                <p className="eyebrow">{demo.category}</p>
-                <h3 className="demo-card__title">{demo.label}</h3>
-                <p className="demo-card__desc">{demo.description}</p>
+                <p className="eyebrow enhanced">{demo.category}</p>
+                <h3 className="demo-card__title enhanced">{demo.label}</h3>
+                <p className="demo-card__desc enhanced">{demo.description}</p>
                 <p className="demo-card__shows">
                   <strong>What this sample shows:</strong> {demo.whatThisShows}
                 </p>

@@ -6,9 +6,7 @@ export default function Hero() {
     <section className="hero" id="top">
       <div className="container hero-grid">
         <div className="hero-copy">
-          <p className="eyebrow">
-            <span className="eyebrow-dot" /> {hero.trustBadge}
-          </p>
+          <p className="eyebrow enhanced">{hero.trustBadge}</p>
           <h1>{hero.headline}</h1>
           <p className="hero-sub">{hero.subhead}</p>
 

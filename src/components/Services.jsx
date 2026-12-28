@@ -63,14 +63,14 @@ export default function Services() {
           {site.services.map((service) => (
             <Reveal
               as="article"
-              className="bento-tile"
+              className="bento-tile enhanced"
               key={service.title}
             >
-              <div className="bento-icon">{serviceIcons[service.icon] || serviceIcons.phone}</div>
-              <h3 className="bento-title">{service.title}</h3>
-              <p className="bento-desc">{service.desc}</p>
+              <div className="bento-icon enhanced">{serviceIcons[service.icon] || serviceIcons.phone}</div>
+              <h3 className="bento-title enhanced">{service.title}</h3>
+              <p className="bento-desc enhanced">{service.desc}</p>
               <a
-                className="bento-wa-btn"
+                className="bento-wa-btn enhanced"
                 href={whatsappUrl(`Hi Kaven Web Studio, I saw your portfolio and I'm interested in ${service.title}.`)}
                 target="_blank"
                 rel="noreferrer"
