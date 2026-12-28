@@ -39,7 +39,6 @@ export default function Process() {
         {/* Good to know */}
         <Reveal className="good-to-know">
           <div>
-            <span className="good-icon" aria-hidden="true">✳</span>
             <h3>Good to know</h3>
           </div>
           <ul>
