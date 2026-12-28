@@ -1680,9 +1680,14 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 
 .contact-cta-band .process-message-strip {
   margin-top: 0;
-  color: rgba(255, 255, 255, 0.95);
   font-weight: 500;
   gap: 12px;
+}
+
+.contact-cta-band .process-message-strip p {
+  color: #FFFFFF;
+  margin-bottom: 0;
+  max-width: none;
 }
 
 .contact-cta-band .contact-text {
